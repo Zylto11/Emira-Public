@@ -1,2 +1,9 @@
 # Emira-Public
-The public repo of a Private project, Emira. This repository includes documentation that needs to be public for legal/verification/informational reasons. 
+
+The public repository for the private **Emira** project. This repository hosts documentation published for legal, verification, informational, and educational purposes.
+
+## Legal & Policy Documents
+
+### Emira Discord Bot
+* [Terms of Service](legal/discord-bot/TERMS_OF_SERVICE.md)
+* Privacy Policy *(planned)*
