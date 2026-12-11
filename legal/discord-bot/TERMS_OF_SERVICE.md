@@ -2,6 +2,8 @@
 
 **Last Updated:** December 11, 2026
 
+> **Quick Disclaimer** The bot will NOT join voice channels and record conversations in unauthorized channels where ALL users are NOT AWARE that it MAY collect data for AI/ML training. Please message @Zylto11 on discord for any bot misbehavior or for  the deletion of collected data. I will respond as soon as possible within 7 business days. an email to skittlo51y@gmail.com may also be used, but may take longer business days.
+
 > **Scope:** These Terms of Service govern only your interaction with the **Emira Discord Bot** (including its voice and text features on Discord). Separate terms apply to Emira's general software, livestreams, websites, or other public materials.
 
 ---
