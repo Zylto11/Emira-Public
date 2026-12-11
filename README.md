@@ -6,4 +6,4 @@ The public repository for the private **Emira** project. This repository hosts d
 
 ### Emira Discord Bot
 * [Terms of Service](legal/discord-bot/TERMS_OF_SERVICE.md)
-* Privacy Policy *(planned)*
+* [Privacy Policy](legal/discord-bot/PRIVACY_POLICY.md)

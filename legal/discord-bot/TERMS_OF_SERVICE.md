@@ -42,7 +42,7 @@
 
 ## 5. Text Interaction, Data Collection & AI/ML Training Notice
 
-1. **Broad Data Collection:** Messages, replies, mentions, attachments, voice notes, voice channel audio, transcripts, speaker profiles, safety flags, and related Discord metadata that the Bot is technically able to access may be collected, logged, and retained for conversational memory, safety moderation, debugging, and system operation. *(Full data categories are detailed in the companion Discord Bot Privacy Policy.)*
+1. **Broad Data Collection:** Messages, replies, mentions, attachments, voice notes, voice channel audio, transcripts, speaker profiles, safety flags, and related Discord metadata that the Bot is technically able to access may be collected, logged, and retained for conversational memory, safety moderation, debugging, and system operation. *(Full data categories are detailed in the [Emira Discord Bot Privacy Policy](PRIVACY_POLICY.md).)*
 2. **AI/ML Training & System Improvement:** Because the Bot is operated privately for authorized servers and collaborations, interactions and data collected by the Bot—including text messages, voice audio, transcripts, and associated metadata—**may be used for AI/ML training, fine-tuning, evaluation, and ongoing development of Emira**.
 3. **In-Discord Disclosure:**
    * When the Bot is invited to or joins an authorized server or channel, it is configured to post an **automatic disclaimer message** informing participants that data is collected for AI/ML training and operation.
