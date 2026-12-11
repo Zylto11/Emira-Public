@@ -70,7 +70,7 @@ Data collected by the Bot may be used to:
 ## 6. Data Retention & Deletion Limits
 
 * **Retention Period:** Because collected data supports persistent memory, safety auditing, and ongoing AI/ML development, data may be retained **indefinitely** unless deleted by the operator or removed following an approved request.
-* **Deletion Requests:** Participants in authorized servers may ask the Bot operator directly (within the authorized Discord server where the Bot is deployed) to delete stored user memory, voiceprint bindings, or raw interaction logs.
+* **Deletion Requests:** Participants in authorized servers may request deletion of stored user memory, voiceprint bindings, or raw interaction logs by messaging **@Zylto11** on Discord (target response within 7 business days), or by emailing `skittlo51y@gmail.com` (which may take longer).
 * **Technical & Practical Limits:**
   * Data already incorporated into **trained AI/ML model weights** cannot be retroactively extracted or unlearned.
   * Safety-flag and abuse logs may be retained as necessary to enforce access restrictions or prevent repeat violations.
@@ -88,4 +88,4 @@ The Bot is not age-restricted beyond Discord's own minimum age requirements and 
 
 This Privacy Policy may be updated as Emira's data collection or features evolve. The **Last Updated** date at the top of this document reflects the current revision; continued interaction with the Bot after updates are published constitutes acceptance of the revised Policy.
 
-See also: [Emira Discord Bot — Terms of Service](TERMS_OF_SERVICE.md)
+See also: [Emira Discord Bot — Terms of Service](TERMS_OF_SERVICE.md) · [Emira Project — General Terms of Service](../TERMS_OF_SERVICE.md)

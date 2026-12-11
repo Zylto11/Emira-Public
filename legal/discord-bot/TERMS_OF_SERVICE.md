@@ -2,9 +2,9 @@
 
 **Last Updated:** December 11, 2026
 
-> **Quick Disclaimer** The bot will NOT join voice channels and record conversations in unauthorized channels where ALL users are NOT AWARE that it MAY collect data for AI/ML training. Please message @Zylto11 on discord for any bot misbehavior or for  the deletion of collected data. I will respond as soon as possible within 7 business days. an email to skittlo51y@gmail.com may also be used, but may take longer business days.
+> **Quick Disclaimer:** The bot will NOT join voice channels and record conversations in unauthorized channels where ALL users are NOT AWARE that it MAY collect data for AI/ML training. Please message @Zylto11 on Discord for any bot misbehavior or for the deletion of collected data. I will respond as soon as possible within 7 business days. An email to skittlo51y@gmail.com may also be used, but may take longer business days.
 
-> **Scope:** These Terms of Service govern only your interaction with the **Emira Discord Bot** (including its voice and text features on Discord). Separate terms apply to Emira's general software, livestreams, websites, or other public materials.
+> **Scope:** These Terms of Service govern only your interaction with the **Emira Discord Bot** (including its voice and text features on Discord). Other interactions with the Emira project are governed by the [General Terms of Service](../TERMS_OF_SERVICE.md).
 
 ---
 
@@ -74,7 +74,7 @@ You agree **not** to use the Bot to:
 ## 8. Third-Party Infrastructure & Platform Independence
 
 1. **External Processing:** Depending on runtime configuration, text prompts, voice transcripts, or audio may be processed locally on the operator's hardware or routed through third-party AI/API providers solely to generate responses and operate Bot features.
-2. **Not Affiliated with Discord:** The Emira Discord Bot is an independent project and is not affiliated with, sponsored by, or endorsed by Discord Inc.
+2. **Platform & Organizational Independence:** The Emira Discord Bot is an independent project developed solely by Zylto11 and is not affiliated with, sponsored by, or endorsed by Discord Inc., any VTuber agency, or any private organization.
 
 ---
 
@@ -95,4 +95,4 @@ You agree **not** to use the Bot to:
 ## 11. Changes to These Terms & Inquiries
 
 1. **Updates:** These Terms may be revised as Emira's features evolve. The **Last Updated** date at the top of this document reflects the latest revision; continued interaction with the Bot after changes are published constitutes acceptance of the updated Terms.
-2. **Inquiries & Removal Requests:** Because the Bot operates exclusively in private, authorized spaces, questions, opt-out requests, or data removal inquiries may be raised directly with the Bot operator within the authorized Discord server where the Bot is deployed.
+2. **Inquiries & Removal Requests:** Because the Bot operates exclusively in private, authorized spaces, questions, misbehavior reports, or data removal inquiries may be raised directly with **@Zylto11** on Discord (target response within 7 business days), or via email at `skittlo51y@gmail.com` (which may take longer).

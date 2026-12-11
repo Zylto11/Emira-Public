@@ -2,6 +2,8 @@
 
 **Last Updated:** December 11, 2026
 
+> **Official Notice:** The Emira project does **NOT** issue or endorse any cryptocurrency coins, NFTs, or paid courses on how to build your own version. Anyone claiming affiliation with such offerings is fraudulent and may face legal action.
+
 > **Scope:** These Terms of Service govern all general interactions with the **Emira** project outside of dedicated platform-specific agreements. Where a dedicated policy exists (such as the [Emira Discord Bot Terms of Service](discord-bot/TERMS_OF_SERVICE.md)), that policy governs platform-specific features alongside these General Terms.
 
 ---
@@ -51,14 +53,14 @@ You agree **not** to:
 
 * Violate applicable law or the rules of any host platform where Emira appears.
 * Submit explicit prompts (which will be flagged), or attempt prompt injection, jailbreaking, or coordinated baiting intended to bypass safety filters or force severely explicit, illegal, hateful, harassing, doxxing, or minor-exploitative output.
-* Impersonate Emira or Zylto11, or misrepresent AI-generated audio or text from Emira as authentic human statements for fraud, defamation, or harassment.
+* Impersonate Emira or Zylto11, promote unauthorized cryptocurrency coins, NFTs, or courses using Emira's name or likeness, or misrepresent AI-generated audio or text from Emira as authentic human statements for fraud, defamation, or harassment.
 * Spam, raid, flood chats or inputs, abuse rate limits, probe private infrastructure, or disrupt livestreams or host systems.
 
 ---
 
 ## 7. Clips, Fan Content & Attribution
 
-1. **Permitted Fan Activity:** Non-commercial clips, reactions, and fan art based on publicly broadcast Emira content are generally welcomed provided they clearly credit **Emira / Zylto11**, do not misrepresent Emira's statements out of context to cause harm, and follow host platform rules.
+1. **Permitted Fan Activity:** Non-commercial clips, reactions, and fan art based on publicly broadcast Emira content are generally permissible and encouraged, provided they clearly reference **Emira or Zylto11**, do not misrepresent Emira's statements out of context to cause harm, and follow host platform rules.
 2. **Prohibited Commercial or Derivative Use:** Commercial exploitation, merchandise, paid redistributions, AI voice or avatar cloning, or implying official endorsement require prior written permission from Zylto11. Zylto11 reserves the right to request takedown of any derivative content that violates these Terms.
 
 ---
@@ -66,7 +68,7 @@ You agree **not** to:
 ## 8. Third-Party Platforms & Processing
 
 1. **External Services:** Depending on runtime configuration, inputs may be processed locally on operator-controlled hardware or routed through third-party AI/API providers solely to generate responses and operate features.
-2. **Platform Independence:** Emira is an independent project and is not affiliated with, sponsored by, or endorsed by Twitch, YouTube, Kick, Discord, or other third-party platforms.
+2. **Platform & Organizational Independence:** Emira is an independent project developed solely by Zylto11 and is not currently affiliated with, sponsored by, or endorsed by any VTuber agency, private organization, or third-party platform (including Twitch, YouTube, Kick, or Discord).
 
 ---
 

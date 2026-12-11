@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-**Emira** is an autonomous, artificial intelligence VTuber initiative conceived, architected, and maintained independently by **Zylto11** (originating circa September 2024).
+**Emira** is an autonomous artificial intelligence VTuber initiative conceived, architected, and maintained independently by **Zylto11** (originating circa September 2024).
 
 The endeavor investigates the synthesis of a low-latency, affectively responsive virtual entity capable of sustaining unscripted multimodal conversations, participating in live broadcasts and closed-access collaborations, retaining diachronic conversational state across discrete sessions, and manifesting expressive non-verbal kinetics through a digital avatar—engineered around sovereign, local-first execution. Its overarching teleological ambition is to attain a state of experiential authenticity within virtual environments, ultimately establishing an accessible digital presence with which any individual may interact freely.
 
@@ -42,10 +42,10 @@ At an abstract functional level, Emira operates as a continuous perceptual-cogni
 ## 5. Frequently Asked Questions (FAQ)
 
 ### 1. Is Emira real, or is it an artificial intelligence?
-Emira is a virtual character designed to entertain its audience.Like to Neuro-sama, its core agency is driven by a Large Language Model (LLM), augmented by auxiliary AI's and supporting software.
+Emira is a virtual character designed to entertain its audience. Like Neuro-sama, its core agency is driven by a Large Language Model (LLM), augmented by auxiliary AIs and supporting software.
 
 ### 2. Who is responsible for Emira's creation and stewardship?
-Emira is conceived, developed, and operated solely and independently by **Zylto11**. We are not yet affiliated with any VTuber agency or private organizations.
+Emira is conceived, developed, and operated solely and independently by **Zylto11**. The project is not yet affiliated with any VTuber agency or private organization.
 
 ### 3. Is Emira open-source, or available for public deployment?
 No. Emira is a strictly closed-source, proprietary initiative. All underlying source artifacts, model representations, curated datasets, and associated assets remain the exclusive intellectual property of Zylto11 under the [Custom License Agreement](legal/LICENSE.md). Only public legal and informational materials are exposed via `Emira-Public`.
@@ -72,10 +72,10 @@ Yes, the project actively supports multi-speaker auditory environments—incorpo
 Emira is an experimental generative system governed by stochastic inference rather than deterministic scripting. Consequently, it remains susceptible to transcription artifacts, pragmatic misinterpretation (such as irony), confabulation ("hallucination"), and transient computational latency during active processing or live iteration. Its outputs carry no epistemic guarantee and must never be construed as authoritative or professional counsel.
 
 ### 11. What boundaries govern community clips, derivative edits, or fan artwork?
-Non-commercial clips, commentary highlights, and fan illustrations derived from publicly broadcast material are generally permissible and encouraged, provided clear references to **Emira or Zylto11** and host-platform policies are abided by. Commercial exploitation, deceptive impersonation, or synthetic replication of Emira's vocal identity or avatar assets is prohibited without prior written authorization.
+Non-commercial clips, commentary highlights, and fan illustrations derived from publicly broadcast material are generally permissible and encouraged, provided clear references to **Emira or Zylto11** are included and host-platform policies are observed. Commercial exploitation, deceptive impersonation, or synthetic replication of Emira's vocal identity or avatar assets is prohibited without prior written authorization.
 
 ### 12. How may anomalous bot behavior be reported or data erasure requested?
 For reports of anomalous behavior or requests concerning the erasure of stored interaction data, contact **@Zylto11** directly on Discord (target response window: within 7 business days). Correspondence may alternatively be directed to `skittlo51y@gmail.com`, though email inquiries may entail an extended turnaround.
 
-### 13. Do you plan to publish any articles or technical details about Emira's Internal workings?
-No, I do not for the precievable future. For any external programs that were not developed by zylto11 (for example, python), their licences have been followed accoridnngly. No external programs used have a non-commerical licence.
+### 13. Do you plan to publish any articles or technical details about Emira's internal workings?
+No—there are no plans to disclose internal architectural or implementation details for the foreseeable future. For all third-party software components not authored by **Zylto11** (such as Python and supporting libraries), their respective licenses are observed accordingly, and no external programs utilized carry a non-commercial license.
