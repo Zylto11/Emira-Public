@@ -21,7 +21,7 @@ No one has the right to VIEW, EDIT, WRITE, USE, DISTRIBUTE, or claim ownership o
 Restrictions:
 
 ANY UNAUTHORIZED ACCESS OR USE OF THE CODE IS STRICTLY PROHIBITED.
-Additionally, ANY ACCESS TO THE CODE IS EXCLUSIVE TO Zylto11 AND IS NOT LIMITED TO ANY OTHER PARTIES.
+Additionally, ANY ACCESS TO THE CODE IS EXCLUSIVE TO Zylto11 AND IS NOT PERMITTED TO ANY OTHER PARTIES.
 If you are found accessing, using, or distributing the code without permission, you may be subject to legal action.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Indemnification:
