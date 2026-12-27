@@ -1,0 +1,36 @@
+/* One style for all four language pages. Change the colours here. */
+:root { --bg: #17091d; --panel: #251030; --text: #f3eaf7; --soft: #afbbf2; --accent: #d3fff3; --main: #7f0799; --line: #4b2a5c; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 system-ui, "Segoe UI", "Yu Gothic UI", "Malgun Gothic", "Microsoft YaHei", sans-serif; }
+:lang(ko) { word-break: keep-all; }
+header { background: var(--main); padding: 1.25rem 1.25rem 1.5rem; }
+header > * { max-width: 46rem; margin-inline: auto; }
+main, footer { max-width: 48.5rem; margin-inline: auto; }
+h1 { margin-block: 2rem 1.25rem; }
+/* The banner from Emira's terminal. It shrinks with the screen so that it never breaks. */
+.banner { display: block; white-space: pre; overflow: hidden; font: 700 min(2.05vw, 1.12rem)/1.2 Consolas, Menlo, "DejaVu Sans Mono", monospace; color: var(--accent); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+header p { margin-block: 0 1.25rem; font-size: 1.15rem; }
+.langs, nav { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
+header a { color: #fff; padding: .25rem 0; }
+.langs a { text-decoration: none; }
+.langs a[aria-current] { border-bottom: 2px solid var(--accent); font-weight: 600; }
+main { padding: 1.5rem 1.25rem; }
+a { color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.notice { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1.1rem; }
+section { margin-top: 3rem; }
+h2 { font-size: 1.7rem; line-height: 1.25; margin-bottom: .75rem; }
+h3 { font-size: 1.15rem; color: var(--soft); margin-block: 1.75rem .5rem; }
+ul { padding-left: 1.25rem; }
+li { margin-block: .4rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .75rem .55rem 0; border-bottom: 1px solid var(--line); }
+th[scope="row"] { font-weight: 500; width: 45%; }
+th[scope="col"] { color: var(--soft); font-weight: 500; }
+details { border-bottom: 1px solid var(--line); padding-block: .7rem; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin-block: .5rem 0; }
+footer { padding: 2rem 1.25rem 3rem; color: var(--soft); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

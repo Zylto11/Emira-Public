@@ -2,7 +2,7 @@
 
 **Last Updated:** December 11, 2026
 
-> **Quick Disclaimer:** The bot will NOT join voice channels and record conversations in unauthorized channels where ALL users are NOT AWARE that it MAY collect data for AI/ML training. Please message @Zylto11 on Discord for any bot misbehavior or for the deletion of collected data. I will respond as soon as possible within 7 business days. An email to skittlo51y@gmail.com may also be used, but may take longer business days.
+> **Quick Disclaimer:** The bot will NOT join voice channels and record conversations in unauthorized channels where ALL users are NOT AWARE that it MAY collect data for AI/ML training. Please message @zylto1 on Discord for any bot misbehavior or for the deletion of collected data. I will respond as soon as possible within 7 business days. An email to skittlo51y@gmail.com may also be used, but may take longer business days.
 
 > **Scope:** This Privacy Policy applies solely to data collected, processed, or stored by the **Emira Discord Bot** ("the Bot") across Discord voice channels, text channels, and direct interactions. Separate policies apply to other parts of the Emira project outside Discord.
 
@@ -70,7 +70,7 @@ Data collected by the Bot may be used to:
 ## 6. Data Retention & Deletion Limits
 
 * **Retention Period:** Because collected data supports persistent memory, safety auditing, and ongoing AI/ML development, data may be retained **indefinitely** unless deleted by the operator or removed following an approved request.
-* **Deletion Requests:** Participants in authorized servers may request deletion of stored user memory, voiceprint bindings, or raw interaction logs by messaging **@Zylto11** on Discord (target response within 7 business days), or by emailing `skittlo51y@gmail.com` (which may take longer).
+* **Deletion Requests:** Participants in authorized servers may request deletion of stored user memory, voiceprint bindings, or raw interaction logs by messaging **@zylto1** on Discord (target response within 7 business days), or by emailing `skittlo51y@gmail.com` (which may take longer).
 * **Technical & Practical Limits:**
   * Data already incorporated into **trained AI/ML model weights** cannot be retroactively extracted or unlearned.
   * Safety-flag and abuse logs may be retained as necessary to enforce access restrictions or prevent repeat violations.

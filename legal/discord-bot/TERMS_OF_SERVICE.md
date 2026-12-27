@@ -2,7 +2,7 @@
 
 **Last Updated:** December 11, 2026
 
-> **Quick Disclaimer:** The bot will NOT join voice channels and record conversations in unauthorized channels where ALL users are NOT AWARE that it MAY collect data for AI/ML training. Please message @Zylto11 on Discord for any bot misbehavior or for the deletion of collected data. I will respond as soon as possible within 7 business days. An email to skittlo51y@gmail.com may also be used, but may take longer business days.
+> **Quick Disclaimer:** The bot will NOT join voice channels and record conversations in unauthorized channels where ALL users are NOT AWARE that it MAY collect data for AI/ML training. Please message @zylto1 on Discord for any bot misbehavior or for the deletion of collected data. I will respond as soon as possible within 7 business days. An email to skittlo51y@gmail.com may also be used, but may take longer business days.
 
 > **Scope:** These Terms of Service govern only your interaction with the **Emira Discord Bot** (including its voice and text features on Discord). Other interactions with the Emira project are governed by the [General Terms of Service](../TERMS_OF_SERVICE.md).
 
@@ -95,4 +95,4 @@ You agree **not** to use the Bot to:
 ## 11. Changes to These Terms & Inquiries
 
 1. **Updates:** These Terms may be revised as Emira's features evolve. The **Last Updated** date at the top of this document reflects the latest revision; continued interaction with the Bot after changes are published constitutes acceptance of the updated Terms.
-2. **Inquiries & Removal Requests:** Because the Bot operates exclusively in private, authorized spaces, questions, misbehavior reports, or data removal inquiries may be raised directly with **@Zylto11** on Discord (target response within 7 business days), or via email at `skittlo51y@gmail.com` (which may take longer).
+2. **Inquiries & Removal Requests:** Because the Bot operates exclusively in private, authorized spaces, questions, misbehavior reports, or data removal inquiries may be raised directly with **@zylto1** on Discord (target response within 7 business days), or via email at `skittlo51y@gmail.com` (which may take longer).
