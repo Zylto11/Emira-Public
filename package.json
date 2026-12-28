@@ -1,0 +1,13 @@
+{
+  "name": "emira-public-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "npm run build && cf deploy --prebuilt"
+  },
+  "devDependencies": {
+    "cf": "^0.15.0"
+  }
+}

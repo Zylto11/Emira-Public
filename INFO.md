@@ -77,10 +77,10 @@ Emira is an experimental generative system governed by stochastic inference rath
 Non-commercial clips, commentary highlights, and fan illustrations derived from publicly broadcast material are generally permissible and encouraged, provided clear references to **Emira or Zylto11** are included and host-platform policies are observed. Commercial exploitation, deceptive impersonation, or synthetic replication of Emira's vocal identity or avatar assets is prohibited without prior written authorization.
 
 ### 12. How may anomalous bot behavior be reported or data erasure requested?
-For reports of anomalous behavior or requests concerning the erasure of stored interaction data, contact **@zylto1** directly on Discord (target response window: within 7 business days). Correspondence may alternatively be directed to `skittlo51y@gmail.com`, though email inquiries may entail an extended turnaround.
+For reports of anomalous behavior or requests concerning the erasure of stored interaction data, contact **@zylto1** directly on Discord (target response window: within 7 business days). Correspondence may alternatively be directed to `zylto@zyltoai.dev`, though email inquiries may entail an extended turnaround.
 
 ### 13. Do you plan to publish any articles or technical details about Emira's internal workings?
-No, there are no plans yet to disclose internal architectural or implementation details, likely for the foreseeable future. For all third-party software components not authored by **Zylto11** (such as Python and supporting libraries), their respective licenses are observed accordingly. If you believe your software is being unlawfully used in this project, please contact me at `skittlo51y@gmail.com` or on Discord: **@zylto1**, and we can discuss it further.
+No, there are no plans yet to disclose internal architectural or implementation details, likely for the foreseeable future. For all third-party software components not authored by **Zylto11** (such as Python and supporting libraries), their respective licenses are observed accordingly. If you believe your software is being unlawfully used in this project, please contact me at `zylto@zyltoai.dev` or on Discord: **@zylto1**, and we can discuss it further.
 
 ---
 

@@ -7,6 +7,6 @@
 | Korean | With her new voice, not on stream yet | Yes |
 | Chinese (Mandarin) | With her new voice, not on stream yet | Yes |
 
-**Which language should I write in?** English works best. Understanding the other three is one of the things we are working on.
+**Which language should I write in?** English works best. Understanding the other three is one of the things I am working on.
 
 **Will there be more languages?** No, just these 4.

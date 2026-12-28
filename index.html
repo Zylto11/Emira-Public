@@ -3,172 +3,390 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Project Emira</title>
+  <title>Project Emira — zyltoai.dev</title>
   <meta name="description" content="An AI VTuber, made independently by Zylto11.">
-  <link rel="alternate" hreflang="en" href="index.html">
-  <link rel="alternate" hreflang="ja" href="ja.html">
-  <link rel="alternate" hreflang="ko" href="ko.html">
-  <link rel="alternate" hreflang="zh-Hans" href="zh.html">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#08090e">
+  <link rel="canonical" href="https://zyltoai.dev/Emira-public/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="zyltoai.dev">
+  <meta property="og:title" content="Project Emira — zyltoai.dev">
+  <meta property="og:description" content="An AI VTuber, made independently by Zylto11.">
+  <meta property="og:url" content="https://zyltoai.dev/Emira-public/">
+  <meta property="og:image" content="https://zyltoai.dev/og.png">
+  <link rel="alternate" hreflang="en" href="/Emira-public/">
+  <link rel="alternate" hreflang="zh-Hans" href="/Emira-public/zh">
+  <link rel="alternate" hreflang="ja" href="/Emira-public/ja">
+  <link rel="alternate" hreflang="ko" href="/Emira-public/ko">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/Emira-public/style.css">
 </head>
-<body>
-  <header>
-    <div class="langs">
-      <a href="./" lang="en" aria-current="page">English</a>
-      <a href="ja.html" lang="ja">日本語</a>
-      <a href="ko.html" lang="ko">한국어</a>
-      <a href="zh.html" lang="zh-Hans">中文</a>
+<body class="intro-active">
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar reveal-after-intro">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a href="/" class="brand" aria-label="zyltoai.dev home">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-text">zyltoai.dev</span>
+        </a>
+        <span class="brand-slash mono" aria-hidden="true">/</span>
+        <a href="/Emira-public/" class="brand-sub mono">Emira-public</a>
+      </div>
+
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#about">About</a>
+        <a href="#versions">Versions</a>
+        <a href="#collabs">Collabs</a>
+        <a href="#faq">FAQ</a>
+        <a href="/Emira-public/docs/">Docs</a>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-label="Language selector">
+        <a href="/Emira-public/" class="lang-btn" data-lang="en" lang="en" aria-current="page">EN</a>
+        <a href="/Emira-public/zh" class="lang-btn" data-lang="zh" lang="zh-Hans">中文</a>
+        <a href="/Emira-public/ja" class="lang-btn" data-lang="ja" lang="ja">日本語</a>
+        <a href="/Emira-public/ko" class="lang-btn" data-lang="ko" lang="ko">한국어</a>
+      </div>
     </div>
-    <h1><span class="sr">Project Emira</span><span class="banner" aria-hidden="true">    ____               _           __     ________  ___________  ___
+  </header>
+
+  <main id="top" class="container">
+    <div class="back-row reveal-after-intro">
+      <a href="/" class="g-btn g-btn--compact">← Back to zyltoai.dev</a>
+      <a href="/Emira-public/docs/" class="g-btn g-btn--compact">Browse Docs &amp; Legal ↗</a>
+    </div>
+
+    <section class="hero" aria-labelledby="emira-title">
+      <div class="sweep-stage">
+        <div class="sweep-line sweep-line--eyebrow">
+          <div class="sweep-mask">
+            <span class="eyebrow mono">zyltoai.dev / Emira-public · local-first ai vtuber</span>
+          </div>
+          <span class="sweep-beam" aria-hidden="true"></span>
+        </div>
+
+        <div class="sweep-line sweep-line--title">
+          <div class="sweep-mask">
+            <h1 id="emira-title" class="hero-heading">
+              <span class="sr">Project Emira</span>
+              <span class="banner" aria-hidden="true">    ____               _           __     ________  ___________  ___
    / __ \_________    (_)__  _____/ /_   / ____/  |/  /  _/ __ \/   |
   / /_/ / ___/ __ \  / / _ \/ ___/ __/  / __/ / /|_/ // // /_/ / /| |
  / ____/ /  / /_/ / / /  __/ /__/ /_   / /___/ /  / // // _, _/ ___ |
 /_/   /_/   \____/_/ /\___/\___/\__/  /_____/_/  /_/___/_/ |_/_/  |_|
-                /___/</span></h1>
-    <p>An AI VTuber, made independently by Zylto11.</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#goals">Goals</a>
-      <a href="#versions">Versions</a>
-      <a href="#languages">Languages</a>
-      <a href="#collabs">Collabs</a>
-      <a href="#faq">FAQ</a>
-      <a href="#legal">Legal</a>
-    </nav>
-  </header>
-  <main>
-    <p class="notice">This project has <strong>no cryptocurrency coins, no NFTs and no courses</strong> on making your own version. Anyone claiming otherwise is fake.</p>
+                /___/</span>
+            </h1>
+          </div>
+          <span class="sweep-beam" aria-hidden="true"></span>
+        </div>
+      </div>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>Emira is an AI VTuber, conceived, built and maintained by Zylto11 alone. The idea dates from September 2024.</p>
-      <p>The project aims for a virtual character who answers quickly and with feeling, holds unscripted conversations, joins streams and collaborations, remembers people between sessions and expresses herself through an avatar. It runs locally first.</p>
-      <p>The overall goal is a digital presence that feels authentic and that anyone can interact with freely. The project is not planned to be open source anytime soon.</p>
+      <p class="hero-lead reveal-after-intro">An AI VTuber, made independently by Zylto11.</p>
+
+      <div class="hero-actions reveal-after-intro">
+        <a href="/Emira-public/docs/" class="g-btn g-btn--primary">Documentation &amp; Legal</a>
+        <a href="/Emira-public/docs/info" class="g-btn">Project Dossier</a>
+        <a href="https://github.com/Zylto11/Emira-Public" target="_blank" rel="noopener noreferrer" class="g-btn">GitHub Repo ↗</a>
+      </div>
+
+      <div class="g-card notice-card reveal-after-intro">
+        This project has <strong>no cryptocurrency coins, no NFTs and no courses</strong> on making your own version. Anyone claiming otherwise is fake.
+      </div>
     </section>
 
-    <section id="goals">
-      <h2>Goals</h2>
-      <ul>
-        <li><strong>Unscripted conversation: </strong>fluid, real-time exchange by voice, text and in virtual spaces, with proper memory and long-term context.</li>
-        <li><strong>An expressive body: </strong>speech and voice matched with avatar movement, facial expression and reactions.</li>
-        <li><strong>Continuity: </strong>remembering people and context between sessions instead of starting over.</li>
-        <li><strong>Emotion research: </strong>exploring how an AI can convey feelings, tone and a coherent personality in entertainment.</li>
-        <li><strong>Local first: </strong>the core keeps working without depending on the cloud. Outside services are used only where they help.</li>
-        <li><strong>Understanding more languages (in progress): </strong>Japanese, Korean and Chinese as well as English.</li>
-      </ul>
-      <p>There are 3 more hidden goals that can't be revealed yet, because that may prevent them from becoming achievable. They are legal and ethical, of course.</p>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="about" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">01</span>
+        <h2 class="section-title">About</h2>
+      </div>
+      <div class="g-card panel">
+        <p>Emira is an AI VTuber, conceived, built and maintained by Zylto11 alone. The idea dates from September 2024.</p>
+        <p>The project aims for a virtual character who answers quickly and with feeling, holds unscripted conversations, joins streams and collaborations, remembers people between sessions and expresses herself through an avatar. It runs locally first.</p>
+        <p>The overall goal is a digital presence that feels authentic and that anyone can interact with freely. The project is not planned to be open source anytime soon.</p>
+      </div>
     </section>
 
-    <section id="versions">
-      <h2>Versions</h2>
-      <p><strong>Live right now: </strong>AI v1, VoiceV1, MotionEngine V1, SingingEngine V2, 'Synthesia' Harness (beta) (since 19 December 2026)</p>
-      <h3>What she can do</h3>
-      <table>
-        <tr><th scope="row">Answer chat out loud</th><td>Yes</td></tr>
-        <tr><th scope="row">Talk through voice and text</th><td>Text: yes. Voice: experimental</td></tr>
-        <tr><th scope="row">Text chat on Discord</th><td>Yes</td></tr>
-        <tr><th scope="row">Talk to guests by voice</th><td>Not yet</td></tr>
-        <tr><th scope="row">Sing</th><td>Yes</td></tr>
-        <tr><th scope="row">Play games</th><td>Not yet</td></tr>
-        <tr><th scope="row">Live2D avatar (VTube Studio)</th><td>Yes</td></tr>
-        <tr><th scope="row">Live3D avatar</th><td>Not yet, in development</td></tr>
-      </table>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="goals" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">02</span>
+        <h2 class="section-title">Goals</h2>
+      </div>
+      <div class="g-card panel">
+        <ul class="clean-list">
+          <li><span><strong>Unscripted conversation:</strong> fluid, real-time exchange by voice, text and in virtual spaces, with proper memory and long-term context.</span></li>
+          <li><span><strong>An expressive body:</strong> speech and voice matched with avatar movement, facial expression and reactions.</span></li>
+          <li><span><strong>Continuity:</strong> remembering people and context between sessions instead of starting over.</span></li>
+          <li><span><strong>Emotion research:</strong> exploring how an AI can convey feelings, tone and a coherent personality in entertainment.</span></li>
+          <li><span><strong>Local first:</strong> the core keeps working without depending on the cloud. Outside services are used only where they help.</span></li>
+          <li><span><strong>Understanding more languages (in progress):</strong> Japanese, Korean and Chinese as well as English.</span></li>
+        </ul>
+        <p>There are 3 more hidden goals that can't be revealed yet, because that may prevent them from becoming achievable. They are legal and ethical, of course.</p>
+      </div>
     </section>
 
-    <section id="languages">
-      <h2>Languages</h2>
-      <table>
-        <tr><th scope="col">Language</th><th scope="col">Speaks</th><th scope="col">Sings</th></tr>
-        <tr><th scope="row">English</th><td>Yes</td><td>Yes</td></tr>
-        <tr><th scope="row">Japanese</th><td>With her new voice, not on stream yet</td><td>Yes</td></tr>
-        <tr><th scope="row">Korean</th><td>With her new voice, not on stream yet</td><td>Yes</td></tr>
-        <tr><th scope="row">Chinese (Mandarin)</th><td>With her new voice, not on stream yet</td><td>Yes</td></tr>
-      </table>
-      <p>English works best when you write to her. Understanding the other three languages is something we are working on. No languages beyond these four are planned.</p>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="versions" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">03</span>
+        <h2 class="section-title">Versions</h2>
+      </div>
+      <div class="g-card panel">
+        <div class="stack-bar">
+          <span class="stack-status mono"><span class="stack-dot" aria-hidden="true"></span>Live right now</span>
+          <span class="stack-since mono">Since Dec 19, 2026</span>
+        </div>
+        <div class="stack-grid" aria-label="Live system versions">
+          <div class="stack-module">
+            <span class="stack-cat mono">Core</span>
+            <span class="stack-name">Core AI</span>
+            <span class="stack-ver mono">v1</span>
+          </div>
+          <div class="stack-module">
+            <span class="stack-cat mono">Speech</span>
+            <span class="stack-name">Voice Engine</span>
+            <span class="stack-ver mono">v1</span>
+          </div>
+          <div class="stack-module">
+            <span class="stack-cat mono">Avatar</span>
+            <span class="stack-name">Motion Engine</span>
+            <span class="stack-ver mono">v1</span>
+          </div>
+          <div class="stack-module">
+            <span class="stack-cat mono">Vocals</span>
+            <span class="stack-name">Singing Engine</span>
+            <span class="stack-ver mono">v2</span>
+          </div>
+          <div class="stack-module">
+            <span class="stack-cat mono">Harness</span>
+            <span class="stack-name">Synthesia Harness</span>
+            <span class="stack-ver mono">Beta</span>
+          </div>
+        </div>
+        <h3 class="sub-heading">What she can do</h3>
+        <div class="table-wrap">
+          <table>
+            <tr><th scope="row">Answer chat out loud</th><td>Yes</td></tr>
+            <tr><th scope="row">Talk through voice and text</th><td>Text: yes. Voice: experimental</td></tr>
+            <tr><th scope="row">Text chat on Discord</th><td>Yes</td></tr>
+            <tr><th scope="row">Talk to guests by voice</th><td>Not yet</td></tr>
+            <tr><th scope="row">Sing</th><td>Yes</td></tr>
+            <tr><th scope="row">Play games</th><td>Not yet</td></tr>
+            <tr><th scope="row">Live2D avatar (VTube Studio)</th><td>Yes</td></tr>
+            <tr><th scope="row">Live3D avatar</th><td>Not yet, in development</td></tr>
+          </table>
+        </div>
+      </div>
     </section>
 
-    <section id="collabs">
-      <h2>Collabs</h2>
-      <table>
-        <tr><th scope="row">Open for collabs right now?</th><td>Yes</td></tr>
-        <tr><th scope="row">How to ask</th><td>Discord, <strong>@zylto1</strong></td></tr>
-        <tr><th scope="row">What you need</th><td>To be decided</td></tr>
-        <tr><th scope="row">How a collab works</th><td>To be decided</td></tr>
-        <tr><th scope="row">Past collabs</th><td>None yet</td></tr>
-      </table>
-      <ul>
-        <li>Emira is an AI. Nobody writes her answers, so she can be wrong or say something odd.</li>
-        <li>What you say may be stored and used to improve her. See the legal documents below.</li>
-      </ul>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="languages" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">04</span>
+        <h2 class="section-title">Languages</h2>
+      </div>
+      <div class="g-card panel">
+        <div class="table-wrap">
+          <table>
+            <tr><th scope="col">Language</th><th scope="col">Speaks</th><th scope="col">Sings</th></tr>
+            <tr><th scope="row">English</th><td>Yes</td><td>Yes</td></tr>
+            <tr><th scope="row">Japanese</th><td>With her new voice, not on stream yet</td><td>Yes</td></tr>
+            <tr><th scope="row">Korean</th><td>With her new voice, not on stream yet</td><td>Yes</td></tr>
+            <tr><th scope="row">Chinese (Mandarin)</th><td>With her new voice, not on stream yet</td><td>Yes</td></tr>
+          </table>
+        </div>
+        <p style="margin-top: 1rem;">English works best when you write to her. Understanding the other three languages is something I am working on. No languages beyond these four are planned.</p>
+      </div>
     </section>
 
-    <section id="faq">
-      <h2>FAQ</h2>
-      <details>
-        <summary>Is Emira real, or an AI?</summary>
-        <p>Emira is a virtual character made to entertain. Like Neuro-sama, she is driven by a large language model, supported by other AIs and software.</p>
-      </details>
-      <details>
-        <summary>Who makes Emira?</summary>
-        <p>Zylto11 alone. The project is not yet affiliated with any VTuber agency or private organization.</p>
-      </details>
-      <details>
-        <summary>Is Emira open source?</summary>
-        <p>No. Emira is closed source, and everything behind her belongs to Zylto11 under the <a href='https://github.com/Zylto11/Emira-Public/blob/main/legal/LICENSE.md'>Custom License Agreement</a>. More information may be released at Zylto11's sole discretion.</p>
-      </details>
-      <details>
-        <summary>Can I invite the Discord bot to my server?</summary>
-        <p>No. It runs only on authorized private servers and in vetted collaborations.</p>
-      </details>
-      <details>
-        <summary>Does Emira run locally or in the cloud?</summary>
-        <p>Local first. Some outside services may be used, depending on the setup.</p>
-      </details>
-      <details>
-        <summary>Does she remember people?</summary>
-        <p>Yes, between sessions. Memories may be shortened, summarized or reset during development.</p>
-      </details>
-      <details>
-        <summary>Are interactions logged or used for training?</summary>
-        <p>They may be kept for memory, safety, troubleshooting and AI training. This covers public streams and authorized private collabs. Details are in the <a href='https://github.com/Zylto11/Emira-Public/blob/main/legal/discord-bot/PRIVACY_POLICY.md'>Discord privacy policy</a>.</p>
-      </details>
-      <details>
-        <summary>Is there an age limit?</summary>
-        <p>Only the one set by the platform you use, such as Twitch, YouTube or Discord. Safety systems work to block severely explicit output and flag explicit prompts as best as possible.</p>
-      </details>
-      <details>
-        <summary>Can she talk with several people, or sing?</summary>
-        <p>She sings. Conversations with several people at once are supported by the project and still being worked on.</p>
-      </details>
-      <details>
-        <summary>Why does she get things wrong or answer late?</summary>
-        <p>She is experimental and isn't scripted. She can mishear, miss irony, make things up or need time to think. Never treat what she says as professional advice.</p>
-      </details>
-      <details>
-        <summary>May I post clips or fan art?</summary>
-        <p>Yes, if it's non-commercial, clearly credits Emira or Zylto11 and follows the platform's rules. Commercial use, impersonation and copying her voice or avatar need written permission.</p>
-      </details>
-      <details>
-        <summary>How do I report a problem or have my data deleted?</summary>
-        <p>Message <strong>@zylto1</strong> on Discord (usually answered within 7 business days) or write to <a href='mailto:skittlo51y@gmail.com'>skittlo51y@gmail.com</a>, which may take longer.</p>
-      </details>
-      <details>
-        <summary>Will you publish how Emira works?</summary>
-        <p>There are no plans for that yet. If you believe your software is being used unlawfully in this project, please get in touch by Discord or email.</p>
-      </details>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="collabs" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">05</span>
+        <h2 class="section-title">Collabs</h2>
+      </div>
+      <div class="g-card panel">
+        <div class="table-wrap">
+          <table>
+            <tr><th scope="row">Open for collabs right now?</th><td>Yes</td></tr>
+            <tr><th scope="row">How to ask</th><td>Discord, <strong>@zylto1</strong></td></tr>
+            <tr><th scope="row">What you need</th><td>To be decided</td></tr>
+            <tr><th scope="row">How a collab works</th><td>To be decided</td></tr>
+            <tr><th scope="row">Past collabs</th><td>None yet</td></tr>
+          </table>
+        </div>
+        <ul class="clean-list" style="margin-top: 1.1rem;">
+          <li><span>Emira is powered by an AI. Nobody writes her answers, so please don't take what she says too seriously.</span></li>
+          <li><span>What you say may be stored and used to improve her. See the legal documents below.</span></li>
+        </ul>
+      </div>
     </section>
 
-    <section id="legal">
-      <h2>Legal</h2>
-      <ul>
-        <li><a href="https://github.com/Zylto11/Emira-Public/blob/main/legal/TERMS_OF_SERVICE.md">General Terms of Service</a></li>
-        <li><a href="https://github.com/Zylto11/Emira-Public/blob/main/legal/LICENSE.md">Custom License Agreement</a></li>
-        <li><a href="https://github.com/Zylto11/Emira-Public/blob/main/legal/discord-bot/TERMS_OF_SERVICE.md">Discord bot: Terms of Service</a></li>
-        <li><a href="https://github.com/Zylto11/Emira-Public/blob/main/legal/discord-bot/PRIVACY_POLICY.md">Discord bot: Privacy Policy</a></li>
-        <li><a href="https://github.com/Zylto11/Emira-Public/blob/main/INFO.md">Full project dossier</a></li>
-      </ul>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="faq" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">06</span>
+        <h2 class="section-title">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details class="g-card faq-item">
+          <summary>Is Emira real, or an AI?</summary>
+          <p>Emira is a virtual character made to entertain. Like Neuro-sama, she is driven by a large language model, supported by other AIs and software.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Who made Emira?</summary>
+          <p>Zylto11 alone. The project is not yet affiliated with any VTuber agency or private organization.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Is Emira open source?</summary>
+          <p>No. Emira is closed source, and everything behind her belongs to Zylto11 under the <a href="/Emira-public/docs/license">Custom License Agreement</a>. More information may be released at Zylto11's sole discretion.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Can I invite the Discord bot to my server?</summary>
+          <p>No. It runs only on authorized private servers and in vetted collaborations.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Does Emira run locally or in the cloud?</summary>
+          <p>Local first. Some outside services may be used, depending on the setup.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Does she remember people?</summary>
+          <p>Yes, between sessions. Memories may be shortened, summarized or reset during development.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Are interactions logged or used for training?</summary>
+          <p>They may be kept for memory, safety, troubleshooting and AI training. This covers public streams and authorized private collabs. Details are in the <a href="/Emira-public/docs/discord-privacy">Discord privacy policy</a>.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Is there an age requirement?</summary>
+          <p>Only the one set by the platform you use, such as Twitch, YouTube or Discord. Safety systems work to block severely explicit output and flag explicit prompts as best as possible.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Can she talk with several people, or sing?</summary>
+          <p>She sings. Conversations with several people at once are supported by the project and still being worked on.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Why does she get things wrong or answer late?</summary>
+          <p>She is experimental and isn't scripted. She can mishear, miss irony, make things up or need time to think. Never treat what she says as professional advice.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>May I post clips or fan art?</summary>
+          <p>Yes, if it's non-commercial, clearly credits Emira or Zylto11 and follows the platform's rules. Commercial use, impersonation and copying her voice or avatar need written permission.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>How do I report a problem or have my data deleted?</summary>
+          <p>Message <strong>@zylto1</strong> on Discord (usually answered within 7 business days) or write to <span class="mono">zylto@zyltoai.dev</span>, which may take longer.</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Will you publish how Emira works?</summary>
+          <p>There are no plans for that yet. If you believe your software is being used unlawfully in this project, please get in touch by Discord or email.</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="legal" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">07</span>
+        <h2 class="section-title">Docs &amp; Legal</h2>
+      </div>
+      <div class="docs-grid">
+        <a href="/Emira-public/docs/info" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">Full Project Dossier</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">Architecture overview, core objectives, safety posture, and detailed FAQ.</p>
+          <span class="doc-card-path mono">INFO.md</span>
+        </a>
+        <a href="/Emira-public/docs/terms-of-service" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">General Terms of Service</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">Terms governing general interactions, broadcasts, and public materials.</p>
+          <span class="doc-card-path mono">legal/TERMS_OF_SERVICE.md</span>
+        </a>
+        <a href="/Emira-public/docs/license" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">Custom License Agreement</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">Ownership, restrictions, and proprietary rights for Emira's private codebase.</p>
+          <span class="doc-card-path mono">legal/LICENSE.md</span>
+        </a>
+        <a href="/Emira-public/docs/discord-terms" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">Discord Bot — Terms of Service</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">Invite-only access scope, voice participation, and safety policies on Discord.</p>
+          <span class="doc-card-path mono">legal/discord-bot/TERMS_OF_SERVICE.md</span>
+        </a>
+        <a href="/Emira-public/docs/discord-privacy" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">Discord Bot — Privacy Policy</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">Data collection disclosures, audio processing, memory, and deletion requests.</p>
+          <span class="doc-card-path mono">legal/discord-bot/PRIVACY_POLICY.md</span>
+        </a>
+        <a href="/Emira-public/docs/" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">All Documentation</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">Browse Versions, Languages, Collabs, Dossier, and every policy document.</p>
+          <span class="doc-card-path mono">/Emira-public/docs/</span>
+        </a>
+      </div>
     </section>
   </main>
-  <footer>Inspired by Neuro-sama and Vedal. Credits to Vedal's <a href='https://vedal.ai/advice'>advice page</a>.</footer>
+
+  <footer class="site-footer reveal-after-intro">
+    <div class="site-footer-inner">
+      <div class="footer-brand mono">zyltoai.dev / Emira-public</div>
+
+      <nav class="footer-links mono" aria-label="Footer links">
+        <a href="/">zyltoai.dev</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="/Emira-public/docs/">Docs</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="/advice">Advice</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://github.com/Zylto11/Emira-Public" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://x.com/Zylto11" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://www.twitch.tv/zylto11" target="_blank" rel="noopener noreferrer">Twitch</a>
+      </nav>
+
+      <div class="footer-email-row mono">
+        <span>Email</span>
+        <span class="footer-sep" aria-hidden="true">—</span>
+        <span class="footer-email-addr">zylto@zyltoai.dev</span>
+        <button type="button" class="footer-copy-btn mono" data-copy-text="zylto@zyltoai.dev" data-copied-label="Copied">
+          <span>Copy</span>
+        </button>
+      </div>
+
+      <p class="footer-credit mono">Inspired by Neuro-sama and Vedal · Credits to <a href="https://vedal.ai/advice" target="_blank" rel="noopener noreferrer">vedal.ai/advice</a></p>
+      <p class="footer-copy mono">© 2026 Zylto11 · Project Emira</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/Emira-public/emira.js"></script>
 </body>
 </html>

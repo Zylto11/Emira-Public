@@ -89,4 +89,4 @@ You agree **not** to:
 ## 11. Changes to These Terms & Inquiries
 
 1. **Updates:** These Terms may be updated as the Emira project evolves. The **Last Updated** date at the top of this document reflects the active version; continued interaction after updates constitutes acceptance.
-2. **Inquiries & Removal Requests:** For reports of misbehavior, general inquiries, or requests regarding the deletion of collected interaction data, please message **@zylto1** on Discord (target response within 7 business days). An email to `skittlo51y@gmail.com` may also be used, though email responses may take longer.
+2. **Inquiries & Removal Requests:** For reports of misbehavior, general inquiries, or requests regarding the deletion of collected interaction data, please message **@zylto1** on Discord (target response within 7 business days). An email to `zylto@zyltoai.dev` may also be used, though email responses may take longer.

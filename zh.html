@@ -3,173 +3,391 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Project Emira</title>
+  <title>Project Emira — zyltoai.dev</title>
   <meta name="description" content="由 Zylto11 一个人制作的 AI VTuber。">
-  <link rel="alternate" hreflang="en" href="index.html">
-  <link rel="alternate" hreflang="ja" href="ja.html">
-  <link rel="alternate" hreflang="ko" href="ko.html">
-  <link rel="alternate" hreflang="zh-Hans" href="zh.html">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#08090e">
+  <link rel="canonical" href="https://zyltoai.dev/Emira-public/zh">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="zyltoai.dev">
+  <meta property="og:title" content="Project Emira — zyltoai.dev">
+  <meta property="og:description" content="由 Zylto11 一个人制作的 AI VTuber。">
+  <meta property="og:url" content="https://zyltoai.dev/Emira-public/zh">
+  <meta property="og:image" content="https://zyltoai.dev/og.png">
+  <link rel="alternate" hreflang="en" href="/Emira-public/">
+  <link rel="alternate" hreflang="zh-Hans" href="/Emira-public/zh">
+  <link rel="alternate" hreflang="ja" href="/Emira-public/ja">
+  <link rel="alternate" hreflang="ko" href="/Emira-public/ko">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/Emira-public/style.css">
 </head>
-<body>
-  <header>
-    <div class="langs">
-      <a href="./" lang="en">English</a>
-      <a href="ja.html" lang="ja">日本語</a>
-      <a href="ko.html" lang="ko">한국어</a>
-      <a href="zh.html" lang="zh-Hans" aria-current="page">中文</a>
+<body class="intro-active">
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar reveal-after-intro">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a href="/" class="brand" aria-label="zyltoai.dev 首页">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-text">zyltoai.dev</span>
+        </a>
+        <span class="brand-slash mono" aria-hidden="true">/</span>
+        <a href="/Emira-public/zh" class="brand-sub mono">Emira-public</a>
+      </div>
+
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#about">关于</a>
+        <a href="#versions">版本</a>
+        <a href="#collabs">联动</a>
+        <a href="#faq">常见问题</a>
+        <a href="/Emira-public/docs/">文档</a>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-label="语言切换">
+        <a href="/Emira-public/" class="lang-btn" data-lang="en" lang="en">EN</a>
+        <a href="/Emira-public/zh" class="lang-btn" data-lang="zh" lang="zh-Hans" aria-current="page">中文</a>
+        <a href="/Emira-public/ja" class="lang-btn" data-lang="ja" lang="ja">日本語</a>
+        <a href="/Emira-public/ko" class="lang-btn" data-lang="ko" lang="ko">한국어</a>
+      </div>
     </div>
-    <h1><span class="sr">Project Emira</span><span class="banner" aria-hidden="true">    ____               _           __     ________  ___________  ___
+  </header>
+
+  <main id="top" class="container">
+    <div class="back-row reveal-after-intro">
+      <a href="/" class="g-btn g-btn--compact">← 返回 zyltoai.dev</a>
+      <a href="/Emira-public/docs/" class="g-btn g-btn--compact">查看全部文档与条款 ↗</a>
+    </div>
+
+    <section class="hero" aria-labelledby="emira-title">
+      <div class="sweep-stage">
+        <div class="sweep-line sweep-line--eyebrow">
+          <div class="sweep-mask">
+            <span class="eyebrow mono">zyltoai.dev / Emira-public · 本地优先 AI VTuber</span>
+          </div>
+          <span class="sweep-beam" aria-hidden="true"></span>
+        </div>
+
+        <div class="sweep-line sweep-line--title">
+          <div class="sweep-mask">
+            <h1 id="emira-title" class="hero-heading">
+              <span class="sr">Project Emira</span>
+              <span class="banner" aria-hidden="true">    ____               _           __     ________  ___________  ___
    / __ \_________    (_)__  _____/ /_   / ____/  |/  /  _/ __ \/   |
   / /_/ / ___/ __ \  / / _ \/ ___/ __/  / __/ / /|_/ // // /_/ / /| |
  / ____/ /  / /_/ / / /  __/ /__/ /_   / /___/ /  / // // _, _/ ___ |
 /_/   /_/   \____/_/ /\___/\___/\__/  /_____/_/  /_/___/_/ |_/_/  |_|
-                /___/</span></h1>
-    <p>由 Zylto11 一个人制作的 AI VTuber。</p>
-    <nav>
-      <a href="#about">关于 Emira</a>
-      <a href="#goals">目标</a>
-      <a href="#versions">版本</a>
-      <a href="#languages">支持的语言</a>
-      <a href="#collabs">联动</a>
-      <a href="#faq">常见问题</a>
-      <a href="#legal">条款与许可</a>
-    </nav>
-  </header>
-  <main>
-    <p class="notice">Emira <strong>没有发行任何加密货币或 NFT，也没有教人自制同款的课程</strong>。如果你看到有人这样宣传，那一定是假的。</p>
+                /___/</span>
+            </h1>
+          </div>
+          <span class="sweep-beam" aria-hidden="true"></span>
+        </div>
+      </div>
 
-    <section id="about">
-      <h2>关于 Emira</h2>
-      <p>Emira 是一位 AI VTuber，从构思、开发到日常维护，都由 Zylto11 一个人完成。最初的想法诞生于 2024 年 9 月。</p>
-      <p>这个项目希望她能快速又有感情地回应，不靠剧本也能聊天。她会参加直播和联动，记得以前聊过的人，也会用虚拟形象的动作和表情来传达心情。她主要在本地电脑上运行，而不是依靠云端。</p>
-      <p>最终的目标，是让她像真的在你身边一样，谁都可以轻松地和她聊天。不过，近期没有开源的打算。</p>
+      <p class="hero-lead reveal-after-intro">由 Zylto11 一个人制作的 AI VTuber。</p>
+
+      <div class="hero-actions reveal-after-intro">
+        <a href="/Emira-public/docs/" class="g-btn g-btn--primary">文档与条款</a>
+        <a href="/Emira-public/docs/info" class="g-btn">详细项目资料</a>
+        <a href="https://github.com/Zylto11/Emira-Public" target="_blank" rel="noopener noreferrer" class="g-btn">GitHub 仓库 ↗</a>
+      </div>
+
+      <div class="g-card notice-card reveal-after-intro">
+        Emira <strong>没有发行任何加密货币或 NFT，也没有教人自制同款的课程</strong>。如果你看到有人这样宣传，那一定是假的。
+      </div>
     </section>
 
-    <section id="goals">
-      <h2>目标</h2>
-      <ul>
-        <li><strong>没有剧本的对话：</strong>无论是语音、文字还是在虚拟空间里，都能流畅地聊天，并且记得之前的内容和较长的上下文。</li>
-        <li><strong>生动的虚拟形象：</strong>动作、表情和反应会随着说话的内容和声音而变化。</li>
-        <li><strong>连贯的记忆：</strong>不会每次见面都从零开始，而是记得对方，也记得聊过的事。</li>
-        <li><strong>情感研究：</strong>探索 AI 能在多大程度上表达情感、语气和前后一致的个性。</li>
-        <li><strong>本地优先：</strong>核心功能不依赖云端也能运行，只在有帮助的时候才使用外部服务。</li>
-        <li><strong>听懂更多语言（开发中）：</strong>除了英语，也能理解日语、韩语和中文。</li>
-      </ul>
-      <p>另外还有 3 个目标暂时不能公开，因为提前说出来可能会让它们更难实现。当然，这些目标都合法，也符合道德。</p>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="about" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">01</span>
+        <h2 class="section-title">关于 Emira</h2>
+      </div>
+      <div class="g-card panel">
+        <p>Emira 是一位 AI VTuber，从构思、开发到日常维护，都由 Zylto11 一个人完成。最初的想法诞生于 2024 年 9 月。</p>
+        <p>这个项目希望她能快速又有感情地回应，不靠剧本也能聊天。她会参加直播和联动，记得以前聊过的人，也会用虚拟形象的动作和表情来传达心情。她主要在本地电脑上运行，而不是依靠云端。</p>
+        <p>最终的目标，是让她像真的在你身边一样，谁都可以轻松地和她聊天。不过，近期没有开源的打算。</p>
+      </div>
     </section>
 
-    <section id="versions">
-      <h2>版本</h2>
-      <p><strong>目前直播使用的版本：</strong>AI v1, VoiceV1, MotionEngine V1, SingingEngine V2, 'Synthesia' Harness (beta) (自 2026 年 12 月 19 日起)</p>
-      <h3>她现在会什么</h3>
-      <table>
-        <tr><th scope="row">开口回答弹幕</th><td>可以</td></tr>
-        <tr><th scope="row">用语音或文字聊天</th><td>文字：可以；语音：测试中</td></tr>
-        <tr><th scope="row">在 Discord 上打字聊天</th><td>可以</td></tr>
-        <tr><th scope="row">和嘉宾语音聊天</th><td>还不行</td></tr>
-        <tr><th scope="row">唱歌</th><td>可以</td></tr>
-        <tr><th scope="row">玩游戏</th><td>还不行</td></tr>
-        <tr><th scope="row">Live2D 形象（VTube Studio）</th><td>已支持</td></tr>
-        <tr><th scope="row">Live3D 形象</th><td>开发中</td></tr>
-      </table>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="goals" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">02</span>
+        <h2 class="section-title">目标</h2>
+      </div>
+      <div class="g-card panel">
+        <ul class="clean-list">
+          <li><span><strong>没有剧本的对话：</strong>无论是语音、文字还是在虚拟空间里，都能流畅地聊天，并且记得之前的内容和较长的上下文。</span></li>
+          <li><span><strong>生动的虚拟形象：</strong>动作、表情和反应会随着说话的内容和声音而变化。</span></li>
+          <li><span><strong>连贯的记忆：</strong>不会每次见面都从零开始，而是记得对方，也记得聊过的事。</span></li>
+          <li><span><strong>情感研究：</strong>探索 AI 能在多大程度上表达情感、语气和前后一致的个性。</span></li>
+          <li><span><strong>本地优先：</strong>核心功能不依赖云端也能运行，只在有帮助的时候才使用外部服务。</span></li>
+          <li><span><strong>听懂更多语言（开发中）：</strong>除了英语，也能理解日语、韩语和中文。</span></li>
+        </ul>
+        <p>另外还有 3 个目标暂时不能公开，因为提前说出来可能会让它们更难实现。当然，这些目标都合法，也符合道德。</p>
+      </div>
     </section>
 
-    <section id="languages">
-      <h2>支持的语言</h2>
-      <table>
-        <tr><th scope="col">语言</th><th scope="col">说话</th><th scope="col">唱歌</th></tr>
-        <tr><th scope="row">英语</th><td>支持</td><td>支持</td></tr>
-        <tr><th scope="row">日语</th><td>新声音已支持（直播中还没有启用）</td><td>支持</td></tr>
-        <tr><th scope="row">韩语</th><td>新声音已支持（直播中还没有启用）</td><td>支持</td></tr>
-        <tr><th scope="row">中文（普通话）</th><td>新声音已支持（直播中还没有启用）</td><td>支持</td></tr>
-      </table>
-      <p>目前用英语和她聊天，她最容易听懂。对日语、韩语和中文的理解还在开发中。除了这四种语言，没有再增加其他语言的计划。</p>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="versions" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">03</span>
+        <h2 class="section-title">版本</h2>
+      </div>
+      <div class="g-card panel">
+        <div class="stack-bar">
+          <span class="stack-status mono"><span class="stack-dot" aria-hidden="true"></span>当前直播版本</span>
+          <span class="stack-since mono">自 2026 年 12 月 19 日起</span>
+        </div>
+        <div class="stack-grid" aria-label="直播版本配置">
+          <div class="stack-module">
+            <span class="stack-cat mono">Core</span>
+            <span class="stack-name">Core AI</span>
+            <span class="stack-ver mono">v1</span>
+          </div>
+          <div class="stack-module">
+            <span class="stack-cat mono">Speech</span>
+            <span class="stack-name">Voice Engine</span>
+            <span class="stack-ver mono">v1</span>
+          </div>
+          <div class="stack-module">
+            <span class="stack-cat mono">Avatar</span>
+            <span class="stack-name">Motion Engine</span>
+            <span class="stack-ver mono">v1</span>
+          </div>
+          <div class="stack-module">
+            <span class="stack-cat mono">Vocals</span>
+            <span class="stack-name">Singing Engine</span>
+            <span class="stack-ver mono">v2</span>
+          </div>
+          <div class="stack-module">
+            <span class="stack-cat mono">Harness</span>
+            <span class="stack-name">Synthesia Harness</span>
+            <span class="stack-ver mono">Beta</span>
+          </div>
+        </div>
+        <h3 class="sub-heading">她现在会什么</h3>
+        <div class="table-wrap">
+          <table>
+            <tr><th scope="row">开口回答弹幕</th><td>可以</td></tr>
+            <tr><th scope="row">用语音或文字聊天</th><td>文字：可以；语音：测试中</td></tr>
+            <tr><th scope="row">在 Discord 上打字聊天</th><td>可以</td></tr>
+            <tr><th scope="row">和嘉宾语音聊天</th><td>还不行</td></tr>
+            <tr><th scope="row">唱歌</th><td>可以</td></tr>
+            <tr><th scope="row">玩游戏</th><td>还不行</td></tr>
+            <tr><th scope="row">Live2D 形象（VTube Studio）</th><td>已支持</td></tr>
+            <tr><th scope="row">Live3D 形象</th><td>开发中</td></tr>
+          </table>
+        </div>
+      </div>
     </section>
 
-    <section id="collabs">
-      <h2>联动</h2>
-      <table>
-        <tr><th scope="row">现在接受联动邀请吗？</th><td>接受</td></tr>
-        <tr><th scope="row">联系方式</th><td>Discord：<strong>@zylto1</strong></td></tr>
-        <tr><th scope="row">需要准备什么</th><td>还没确定</td></tr>
-        <tr><th scope="row">联动流程</th><td>还没确定</td></tr>
-        <tr><th scope="row">以往的联动</th><td>暂时没有</td></tr>
-      </table>
-      <ul>
-        <li>Emira 是 AI，她的回答不是真人写的，所以可能会说错，或者说出奇怪的话。</li>
-        <li>你说的内容可能会被保存下来，用来改进 Emira。详情请看下方的条款。</li>
-      </ul>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="languages" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">04</span>
+        <h2 class="section-title">支持的语言</h2>
+      </div>
+      <div class="g-card panel">
+        <div class="table-wrap">
+          <table>
+            <tr><th scope="col">语言</th><th scope="col">说话</th><th scope="col">唱歌</th></tr>
+            <tr><th scope="row">英语</th><td>支持</td><td>支持</td></tr>
+            <tr><th scope="row">日语</th><td>新声音已支持（直播中还没有启用）</td><td>支持</td></tr>
+            <tr><th scope="row">韩语</th><td>新声音已支持（直播中还没有启用）</td><td>支持</td></tr>
+            <tr><th scope="row">中文（普通话）</th><td>新声音已支持（直播中还没有启用）</td><td>支持</td></tr>
+          </table>
+        </div>
+        <p style="margin-top: 1rem;">目前用英语和她聊天，她最容易听懂。对日语、韩语和中文的理解还在开发中。除了这四种语言，没有再增加其他语言的计划。</p>
+      </div>
     </section>
 
-    <section id="faq">
-      <h2>常见问题</h2>
-      <details>
-        <summary>Emira 是真人还是 AI？</summary>
-        <p>是 AI。她是为了给观众带来欢乐而创作的虚拟角色。和 Neuro-sama 一样，她的核心是大语言模型（LLM），另外还有其他 AI 和软件配合工作。</p>
-      </details>
-      <details>
-        <summary>她是谁做的？</summary>
-        <p>由 Zylto11 一个人制作，目前没有加入任何 VTuber 经纪公司或其他机构。</p>
-      </details>
-      <details>
-        <summary>Emira 开源吗？</summary>
-        <p>不开源。根据<a href='https://github.com/Zylto11/Emira-Public/blob/main/legal/LICENSE.md'>许可协议</a>，所有权利都归 Zylto11 所有。以后是否公开更多信息，由 Zylto11 决定。</p>
-      </details>
-      <details>
-        <summary>我可以把 Discord 机器人邀请到自己的服务器吗？</summary>
-        <p>不可以。它只能在获得授权的私人服务器，以及事先通过审核的联动中使用。</p>
-      </details>
-      <details>
-        <summary>Emira 是在本地运行，还是在云端运行？</summary>
-        <p>主要在本地电脑上运行。根据设置，有时也会用到一些外部服务。</p>
-      </details>
-      <details>
-        <summary>她会记得和她聊过的人吗？</summary>
-        <p>会，下次再见面她也记得。不过项目还在开发中，她的记忆有时会被精简，也可能被清空重来。</p>
-      </details>
-      <details>
-        <summary>聊天内容会被记录吗？会用来训练 AI 吗？</summary>
-        <p>公开直播和获得授权的私人联动中的内容可能会被保存，用于 Emira 的记忆、安全管理、排查问题和训练 AI。详情请看 <a href='https://github.com/Zylto11/Emira-Public/blob/main/legal/discord-bot/PRIVACY_POLICY.md'>Discord 隐私政策</a>。</p>
-      </details>
-      <details>
-        <summary>有年龄限制吗？</summary>
-        <p>Emira 没有另外设置年龄限制，以你使用的平台（如 Twitch、YouTube 或 Discord）的规定为准。系统设有防止她说出过于露骨内容的机制，也会尽量识别露骨的消息。</p>
-      </details>
-      <details>
-        <summary>她会唱歌吗？能同时和几个人聊天吗？</summary>
-        <p>她会唱歌。同时和几个人聊天的功能还在开发中。</p>
-      </details>
-      <details>
-        <summary>为什么她有时会说错，或者回答得很慢？</summary>
-        <p>因为她是一个没有剧本、仍在实验阶段的 AI。她可能会听错，听不出反话，或者说出不符合事实的内容，有时也需要一点时间思考。请不要把她的话当成专业建议。</p>
-      </details>
-      <details>
-        <summary>我可以发布切片或同人作品吗？</summary>
-        <p>可以，非常欢迎！前提是不用于商业用途，清楚标明 Emira 或 Zylto11，并遵守发布平台的规则。如果要用于商业用途、模仿她的身份，或复制她的声音和形象，必须事先获得书面许可。</p>
-      </details>
-      <details>
-        <summary>怎样反馈问题，或者要求删除我的数据？</summary>
-        <p>请在 Discord 上私信 <strong>@zylto1</strong>，一般会在 7 个工作日内回复。也可以发邮件到 <a href='mailto:skittlo51y@gmail.com'>skittlo51y@gmail.com</a>，但回复可能会慢一些。</p>
-      </details>
-      <details>
-        <summary>以后会公开 Emira 的工作原理吗？</summary>
-        <p>目前没有这个打算。如果你认为自己的软件在这个项目中被擅自使用，请通过 Discord 或邮件联系。</p>
-      </details>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="collabs" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">05</span>
+        <h2 class="section-title">联动</h2>
+      </div>
+      <div class="g-card panel">
+        <div class="table-wrap">
+          <table>
+            <tr><th scope="row">现在接受联动邀请吗？</th><td>接受</td></tr>
+            <tr><th scope="row">联系方式</th><td>Discord：<strong>@zylto1</strong></td></tr>
+            <tr><th scope="row">需要准备什么</th><td>还没确定</td></tr>
+            <tr><th scope="row">联动流程</th><td>还没确定</td></tr>
+            <tr><th scope="row">以往的联动</th><td>暂时没有</td></tr>
+          </table>
+        </div>
+        <ul class="clean-list" style="margin-top: 1.1rem;">
+          <li><span>Emira 由 AI 驱动，她的回答不是真人写的，所以请不要把她说的话太当真。</span></li>
+          <li><span>你说的内容可能会被保存下来，用来改进 Emira。详情请看下方的条款。</span></li>
+        </ul>
+      </div>
     </section>
 
-    <section id="legal">
-      <h2>条款与许可</h2>
-      <ul>
-        <li><a href="https://github.com/Zylto11/Emira-Public/blob/main/legal/TERMS_OF_SERVICE.md">服务条款（通用）</a></li>
-        <li><a href="https://github.com/Zylto11/Emira-Public/blob/main/legal/LICENSE.md">许可协议</a></li>
-        <li><a href="https://github.com/Zylto11/Emira-Public/blob/main/legal/discord-bot/TERMS_OF_SERVICE.md">Discord 机器人服务条款</a></li>
-        <li><a href="https://github.com/Zylto11/Emira-Public/blob/main/legal/discord-bot/PRIVACY_POLICY.md">Discord 机器人隐私政策</a></li>
-        <li><a href="https://github.com/Zylto11/Emira-Public/blob/main/INFO.md">详细项目资料（英文）</a></li>
-      </ul>
-      <p>条款只有英文版。如果本页内容与英文版不一致，以英文版为准。</p>
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="faq" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">06</span>
+        <h2 class="section-title">常见问题</h2>
+      </div>
+      <div class="faq-list">
+        <details class="g-card faq-item">
+          <summary>Emira 是真人还是 AI？</summary>
+          <p>是 AI。她是为了给观众带来欢乐而创作的虚拟角色。和 Neuro-sama 一样，她的核心是大语言模型（LLM），另外还有其他 AI 和软件配合工作。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Emira 是谁制作的？</summary>
+          <p>由 Zylto11 一个人制作，目前没有加入任何 VTuber 经纪公司或其他机构。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Emira 开源吗？</summary>
+          <p>不开源。根据<a href="/Emira-public/docs/license">许可协议</a>，所有权利都归 Zylto11 所有。以后是否公开更多信息，由 Zylto11 决定。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>我可以把 Discord 机器人邀请到自己的服务器吗？</summary>
+          <p>不可以。它只能在获得授权的私人服务器，以及事先通过审核的联动中使用。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>Emira 是在本地运行，还是在云端运行？</summary>
+          <p>主要在本地电脑上运行。根据设置，有时也会用到一些外部服务。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>她会记得和她聊过的人吗？</summary>
+          <p>会，下次再见面她也记得。不过项目还在开发中，她的记忆有时会被精简，也可能被清空重来。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>聊天内容会被记录吗？会用来训练 AI 吗？</summary>
+          <p>公开直播和获得授权的私人联动中的内容可能会被保存，用于 Emira 的记忆、安全管理、排查问题和训练 AI。详情请看 <a href="/Emira-public/docs/discord-privacy">Discord 隐私政策</a>。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>有年龄要求吗？</summary>
+          <p>Emira 没有另外设置年龄要求，以你使用的平台（如 Twitch、YouTube 或 Discord）的规定为准。系统设有防止她说出过于露骨内容的机制，也会尽量识别露骨的消息。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>她会唱歌吗？能同时和几个人聊天吗？</summary>
+          <p>她会唱歌。同时和几个人聊天的功能还在开发中。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>为什么她有时会说错，或者回答得很慢？</summary>
+          <p>因为她是一个没有剧本、仍在实验阶段的 AI。她可能会听错，听不出反话，或者说出不符合事实的内容，有时也需要一点时间思考。请不要把她的话当成专业建议。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>我可以发布切片或同人作品吗？</summary>
+          <p>可以，非常欢迎！前提是不用于商业用途，清楚标明 Emira 或 Zylto11，并遵守发布平台的规则。如果要用于商业用途、模仿她的身份，或复制她的声音和形象，必须事先获得书面许可。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>怎样反馈问题，或者要求删除我的数据？</summary>
+          <p>请在 Discord 上私信 <strong>@zylto1</strong>，一般会在 7 个工作日内回复。也可以发邮件到 <span class="mono">zylto@zyltoai.dev</span>，但回复可能会慢一些。</p>
+        </details>
+        <details class="g-card faq-item">
+          <summary>以后会公开 Emira 的工作原理吗？</summary>
+          <p>目前没有这个打算。如果你认为自己的软件在这个项目中被擅自使用，请通过 Discord 或邮件联系。</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <section id="legal" class="section reveal-after-intro">
+      <div class="section-header">
+        <span class="section-index mono">07</span>
+        <h2 class="section-title">条款、许可与文档</h2>
+      </div>
+      <div class="docs-grid">
+        <a href="/Emira-public/docs/info" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">详细项目资料（英文）</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">抽象架构、核心目标、安全机制与完整 FAQ。</p>
+          <span class="doc-card-path mono">INFO.md</span>
+        </a>
+        <a href="/Emira-public/docs/terms-of-service" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">服务条款（通用）</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">适用于直播、公开互动及项目公开文档的通用条款。</p>
+          <span class="doc-card-path mono">legal/TERMS_OF_SERVICE.md</span>
+        </a>
+        <a href="/Emira-public/docs/license" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">许可协议</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">Emira 私有代码库与数据的所有权及访问限制。</p>
+          <span class="doc-card-path mono">legal/LICENSE.md</span>
+        </a>
+        <a href="/Emira-public/docs/discord-terms" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">Discord 机器人服务条款</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">受邀私密运行范围、语音频道参与与安全规范。</p>
+          <span class="doc-card-path mono">legal/discord-bot/TERMS_OF_SERVICE.md</span>
+        </a>
+        <a href="/Emira-public/docs/discord-privacy" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">Discord 机器人隐私政策</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">数据收集说明、语音处理、记忆与数据删除方式。</p>
+          <span class="doc-card-path mono">legal/discord-bot/PRIVACY_POLICY.md</span>
+        </a>
+        <a href="/Emira-public/docs/" class="g-card doc-card">
+          <div class="doc-card-head">
+            <span class="doc-card-title">查看全部文档</span>
+            <span class="doc-card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="doc-card-desc">浏览版本、语言支持、联动说明及全部政策文档。</p>
+          <span class="doc-card-path mono">/Emira-public/docs/</span>
+        </a>
+      </div>
+      <p class="legal-note">条款只有英文版。如果本页内容与英文版不一致，以英文版为准。</p>
     </section>
   </main>
-  <footer>本项目的灵感来自 Neuro-sama 和 Vedal，本页面参考了 Vedal 的<a href='https://vedal.ai/advice'>建议页面</a>。</footer>
+
+  <footer class="site-footer reveal-after-intro">
+    <div class="site-footer-inner">
+      <div class="footer-brand mono">zyltoai.dev / Emira-public</div>
+
+      <nav class="footer-links mono" aria-label="页脚链接">
+        <a href="/">zyltoai.dev</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="/Emira-public/docs/">文档</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="/advice">建议</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://github.com/Zylto11/Emira-Public" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://x.com/Zylto11" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://www.twitch.tv/zylto11" target="_blank" rel="noopener noreferrer">Twitch</a>
+      </nav>
+
+      <div class="footer-email-row mono">
+        <span>电子邮箱</span>
+        <span class="footer-sep" aria-hidden="true">—</span>
+        <span class="footer-email-addr">zylto@zyltoai.dev</span>
+        <button type="button" class="footer-copy-btn mono" data-copy-text="zylto@zyltoai.dev" data-copied-label="已复制">
+          <span>复制</span>
+        </button>
+      </div>
+
+      <p class="footer-credit mono">本项目的灵感来自 Neuro-sama 和 Vedal · 参考: <a href="https://vedal.ai/advice" target="_blank" rel="noopener noreferrer">vedal.ai/advice</a></p>
+      <p class="footer-copy mono">© 2026 Zylto11 · Project Emira</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/Emira-public/emira.js"></script>
 </body>
 </html>

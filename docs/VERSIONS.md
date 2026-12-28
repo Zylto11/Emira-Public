@@ -2,13 +2,21 @@
 
 What you see and hear on stream, version by version. How Emira is built stays private ([FAQ 13](../INFO.md#13-do-you-plan-to-publish-any-articles-or-technical-details-about-emiras-internal-workings)).
 
-**Live right now:** AI v1, VoiceV1, MotionEngine V1, SingingEngine V2, 'Synthesia' Harness (beta)
+**Live right now (since 2026-12-19):**
+
+| Component | Version |
+|---|---|
+| Core AI | v1 |
+| Voice Engine | v1 |
+| Motion Engine | v1 |
+| Singing Engine | v2 |
+| Synthesia Harness | Beta |
 
 ## Streams
 
 | Date | Version |
 |---|---|
-| 2026-12-19 to present | AI v1, VoiceV1, MotionEngine V1, SingingEngine V2, 'Synthesia' Harness (beta) |
+| 2026-12-19 to present | Core AI v1 · Voice Engine v1 · Motion Engine v1 · Singing Engine v2 · Synthesia Harness (Beta) |
 
 ## What she can do
 
