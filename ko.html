@@ -109,6 +109,21 @@
         <p>Emira는 기획부터 개발, 운영까지 Zylto11이 혼자 맡고 있는 AI 버튜버입니다. 처음 아이디어를 떠올린 것은 2024년 9월입니다.</p>
         <p>빠르게, 그리고 감정을 담아 대답하며 대본 없이 대화하는 캐릭터를 목표로 하고 있습니다. 방송과 합방에 참여하고, 전에 이야기한 사람을 기억하며, 아바타의 움직임과 표정으로도 마음을 전합니다. 기본적으로 클라우드가 아닌 개인 PC에서 돌아갑니다.</p>
         <p>궁극적으로는 정말 곁에 있는 것처럼 느껴지고, 누구나 편하게 말을 걸 수 있는 존재로 만들고 싶습니다. 다만 당분간 오픈소스로 공개할 계획은 없습니다.</p>
+        <h3 class="sub-heading">지속적 상호작용 사이클</h3>
+        <p>Emira는 지속적으로 작동하는 상호작용 시스템입니다. 외부 이벤트와 내부적으로 시작되는 활동을 모두 반영하며, 유지된 컨텍스트를 바탕으로 행동을 결정하고 응답이나 행동을 생성합니다. 그 결과로 이어지는 상호작용과 결과는 이후 활동에도 영향을 줄 수 있습니다.</p>
+        <pre class="diagram-block mono" aria-label="개념도: 지속적 상호작용 사이클"><code>External Events / Internal Activity
+              |
+              v
+           EMIRA
+              |
+              v
+      Responses / Actions
+              |
+              v
+       Subsequent Activity
+
+       Retained Context
+       &lt;----&gt; EMIRA</code></pre>
       </div>
     </section>
 
@@ -308,7 +323,7 @@
             <span class="doc-card-title">프로젝트 상세 문서 (영어)</span>
             <span class="doc-card-arrow" aria-hidden="true">↗</span>
           </div>
-          <p class="doc-card-desc">전체 구조, 핵심 목표, 안전 정책 및 상세 FAQ.</p>
+          <p class="doc-card-desc">프로젝트 개요, 지속적 상호작용 사이클, 핵심 목표, 안전 정책 및 상세 FAQ.</p>
           <span class="doc-card-path mono">INFO.md</span>
         </a>
         <a href="/Emira-public/docs/terms-of-service" class="g-card doc-card">

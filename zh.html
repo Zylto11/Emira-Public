@@ -109,6 +109,21 @@
         <p>Emira 是一位 AI VTuber，从构思、开发到日常维护，都由 Zylto11 一个人完成。最初的想法诞生于 2024 年 9 月。</p>
         <p>这个项目希望她能快速又有感情地回应，不靠剧本也能聊天。她会参加直播和联动，记得以前聊过的人，也会用虚拟形象的动作和表情来传达心情。她主要在本地电脑上运行，而不是依靠云端。</p>
         <p>最终的目标，是让她像真的在你身边一样，谁都可以轻松地和她聊天。不过，近期没有开源的打算。</p>
+        <h3 class="sub-heading">持续交互循环</h3>
+        <p>Emira 作为一个持续运行的交互式系统工作。它既会纳入外部事件，也会包含内部主动发起的活动，并结合保留的上下文来指导自身行为，从而产生回应或动作。由此产生的交互与结果也可以影响后续活动。</p>
+        <pre class="diagram-block mono" aria-label="概念图：持续交互循环"><code>External Events / Internal Activity
+              |
+              v
+           EMIRA
+              |
+              v
+      Responses / Actions
+              |
+              v
+       Subsequent Activity
+
+       Retained Context
+       &lt;----&gt; EMIRA</code></pre>
       </div>
     </section>
 
@@ -308,7 +323,7 @@
             <span class="doc-card-title">详细项目资料（英文）</span>
             <span class="doc-card-arrow" aria-hidden="true">↗</span>
           </div>
-          <p class="doc-card-desc">抽象架构、核心目标、安全机制与完整 FAQ。</p>
+          <p class="doc-card-desc">项目概览、持续交互循环、核心目标、安全机制与完整 FAQ。</p>
           <span class="doc-card-path mono">INFO.md</span>
         </a>
         <a href="/Emira-public/docs/terms-of-service" class="g-card doc-card">

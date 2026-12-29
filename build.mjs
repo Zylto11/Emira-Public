@@ -17,7 +17,7 @@ const DOCS = [
     source: "INFO.md",
     category: "Project",
     title: "Project Dossier & FAQ",
-    description: "Overview, core objectives, abstract architecture, safety posture, and full FAQ.",
+    description: "Overview, core objectives, continuous interaction cycle, safety posture, and full FAQ.",
   },
   {
     slug: "versions",
@@ -149,6 +149,19 @@ function markdownToHtml(markdown, sourceFile) {
       continue;
     }
 
+    // Fenced code blocks (e.g. conceptual diagrams)
+    if (trimmed.startsWith("```")) {
+      const codeLines = [];
+      i += 1;
+      while (i < lines.length && !lines[i].trim().startsWith("```")) {
+        codeLines.push(lines[i]);
+        i += 1;
+      }
+      if (i < lines.length) i += 1;
+      out.push(`<pre class="diagram-block mono"><code>${escapeHtml(codeLines.join("\n"))}</code></pre>`);
+      continue;
+    }
+
     // Horizontal rule (--- or long dashed divider)
     if (/^-{3,}$/.test(trimmed) || /^\*{3,}$/.test(trimmed)) {
       out.push("<hr>");
@@ -257,6 +270,7 @@ function markdownToHtml(markdown, sourceFile) {
     while (
       i < lines.length &&
       lines[i].trim() &&
+      !lines[i].trim().startsWith("```") &&
       !/^#{1,4}\s+/.test(lines[i].trim()) &&
       !lines[i].trim().startsWith(">") &&
       !lines[i].trim().startsWith("|") &&

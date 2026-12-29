@@ -109,6 +109,21 @@
         <p>Emiraは、Zylto11が企画から開発、運営まで一人で手がけているAI VTuberです。最初のアイデアが生まれたのは2024年9月でした。</p>
         <p>目指しているのは、すばやく感情のこもった返事をして、台本なしでおしゃべりができるキャラクターです。配信やコラボに参加し、前に話した人のことを覚え、アバターの動きや表情でも気持ちを伝えます。基本的に、クラウドではなく手元のPCで動きます。</p>
         <p>最終的には、本当にそこにいるように感じられて、誰でも気軽に話せる存在にしたいと考えています。なお、当面はオープンソースにする予定はありません。</p>
+        <h3 class="sub-heading">継続的なインタラクションサイクル</h3>
+        <p>Emiraは継続的に機能するインタラクティブなシステムとして動作します。外部からの出来事と内部から始まる活動の両方を取り入れ、保持されたコンテキストをもとに振る舞いを判断し、応答や行動を生み出します。その結果として生じたやり取りや出来事は、その後の活動にも活かされます。</p>
+        <pre class="diagram-block mono" aria-label="概念図：継続的なインタラクションサイクル"><code>External Events / Internal Activity
+              |
+              v
+           EMIRA
+              |
+              v
+      Responses / Actions
+              |
+              v
+       Subsequent Activity
+
+       Retained Context
+       &lt;----&gt; EMIRA</code></pre>
       </div>
     </section>
 
@@ -308,7 +323,7 @@
             <span class="doc-card-title">プロジェクトの詳しい資料（英語）</span>
             <span class="doc-card-arrow" aria-hidden="true">↗</span>
           </div>
-          <p class="doc-card-desc">全体構成、主要目標、安全方針、詳細なFAQ。</p>
+          <p class="doc-card-desc">プロジェクト概要、継続的なインタラクションサイクル、主要目標、安全方針、詳細なFAQ。</p>
           <span class="doc-card-path mono">INFO.md</span>
         </a>
         <a href="/Emira-public/docs/terms-of-service" class="g-card doc-card">

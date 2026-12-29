@@ -21,14 +21,25 @@ The project aims to achieve a low-latency, affectively responsive virtual person
 
 ---
 
-## 3. Operational Paradigm (Abstract Architecture)
+## 3. Continuous Interaction Cycle
 
-At an abstract functional level, Emira operates as a continuous perceptual-cognitive-expressive feedback loop across interfaced channels:
+Emira operates as an ongoing interactive system. It incorporates external events and internally initiated activity, uses retained context to inform its behaviour, and produces responses or actions. Resulting interactions and outcomes can inform subsequent activity.
 
-1. **Multimodal Ingestion:** The system captures live textual streams, auditory utterances, and platform-originated interaction events from its active and passive operational environment.
-2. **Context & Practical Arbitration:** Incoming stimuli are evaluated to resolve speaker identity, infer addressee intent, reconcile immediate dialogue history, and retrieve relevant cross-session memory records.
-3. **Synthesis & Safety:** Contextualized inputs traverse content-safety guardrails engineered to flag explicit prompts and inhibit severely explicit outputs, while the generative reasoning layer determines both communicative content and conversational turn-taking (including deliberate abstention).
-4. **Expressiveness:** Selected outputs are materialized as speech, singing, text and/or actions in the virtual/real environment, synchronized with corresponding virtual avatar animation and affective states.
+```text
+External Events / Internal Activity
+              |
+              v
+           EMIRA
+              |
+              v
+      Responses / Actions
+              |
+              v
+       Subsequent Activity
+
+       Retained Context
+       <----> EMIRA
+```
 
 ---
 
@@ -59,7 +70,7 @@ No. The Discord interface is restricted exclusively to private, invite-only oper
 The system is conceived around a **Local-First** operational paradigm so primary functionality remains self-reliant rather than wholly tethered to external cloud providers, though selective third-party services may be engaged depending on runtime configuration.
 
 ### 6. Does Emira retain familiarity with participants across separate sessions?
-Yes, Emira incorporates persistent episodic memory mechanisms enabling cross-session contextual recall and participant recognition, though stored representations remain subject to abstraction, compression, or periodic reinitialization during iterative development.
+Yes, Emira uses retained context across separate sessions to recognize returning participants and maintain continuity, though stored context may be shortened, summarized, or reset during iterative development.
 
 ### 7. Are interactions logged or utilized for machine learning development?
 Interactions occurring within channels monitored by Emira—spanning public broadcasts and authorized private collaborations—may be retained to support conversational memory, explicit-content flagging, diagnostic telemetry, and ongoing AI/ML training or refinement. Within Discord, deployment is confined to authorized contexts with disclosure; refer to the [Discord Bot Privacy Policy](legal/discord-bot/PRIVACY_POLICY.md) for exhaustive specifications.
@@ -68,7 +79,7 @@ Interactions occurring within channels monitored by Emira—spanning public broa
 Emira enforces no independent age gate beyond the baseline eligibility thresholds mandated by each host platform (e.g., Twitch, YouTube, or Discord). Dedicated safety mechanisms actively inhibit severely explicit generation, and prompts containing explicit material are flagged as best as possible.
 
 ### 9. Can Emira engage in multi-participant voice environments or vocal performance?
-Yes, the project actively supports multi-speaker auditory environments—incorporating speaker attribution and selective turn-taking—alongside expressive melodic performances and live broadcast interaction.
+Yes, the project supports multi-participant environments alongside melodic performances and live broadcast interaction.
 
 ### 10. Why might Emira exhibit factual discrepancies, anomalous phrasing, or response latency?
 Emira is an experimental generative system governed by stochastic inference rather than deterministic scripting. Consequently, it remains susceptible to transcription artifacts, pragmatic misinterpretation (such as irony), confabulation ("hallucination"), and transient computational latency during active processing or live iteration. Its outputs carry no epistemic guarantee and must **never** be construed as authoritative or professional counsel. Emira is still an "AI", and may make mistakes.

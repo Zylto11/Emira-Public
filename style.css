@@ -1236,6 +1236,42 @@ td {
   margin: 1.1rem 0 1.35rem;
 }
 
+.diagram-block {
+  position: relative;
+  isolation: isolate;
+  margin: 1.15rem 0 1.25rem;
+  padding: 1.15rem 1.35rem;
+  border-radius: var(--radius-sm);
+  background: var(--grad-surface-subtle);
+  overflow-x: auto;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--c-lavender);
+}
+
+.diagram-block::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: var(--grad-border-rest);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.diagram-block code {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  white-space: pre;
+}
+
 /* =========================================================
    Centered Minimalist Accent Sub-Footer
    ========================================================= */
