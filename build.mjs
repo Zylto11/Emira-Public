@@ -287,30 +287,55 @@ function markdownToHtml(markdown, sourceFile) {
   return out.join("\n");
 }
 
-function renderShell({ title, description, canonical, eyebrow, heading, bodyHtml, extraTopMeta = "" }) {
+function renderShell({
+  title,
+  description,
+  canonical = null,
+  noindex = false,
+  activeNav = "docs",
+  eyebrow,
+  heading,
+  bodyHtml,
+  extraTopMeta = "",
+}) {
+  const navCurrent = (key) => (activeNav === key ? ` class="is-current" aria-current="page"` : "");
+  const robotsTag = noindex ? `\n  <meta name="robots" content="noindex">` : "";
+  const canonicalTag = canonical ? `\n  <link rel="canonical" href="${escapeHtml(canonical)}">` : "";
+  const ogUrlTag = canonical ? `\n  <meta property="og:url" content="${escapeHtml(canonical)}">` : "";
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(title)} — Emira-public · zyltoai.dev</title>
-  <meta name="description" content="${escapeHtml(description)}">
-  <meta name="theme-color" content="#08090e">
-  <link rel="canonical" href="${escapeHtml(canonical)}">
+  <meta name="description" content="${escapeHtml(description)}">${robotsTag}
+  <meta name="theme-color" content="#08090e">${canonicalTag}
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="zyltoai.dev">
   <meta property="og:title" content="${escapeHtml(title)} — Emira-public">
-  <meta property="og:description" content="${escapeHtml(description)}">
-  <meta property="og:url" content="${escapeHtml(canonical)}">
+  <meta property="og:description" content="${escapeHtml(description)}">${ogUrlTag}
   <meta property="og:image" content="https://zyltoai.dev/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Zylto11">
+  <meta name="twitter:creator" content="@Zylto11">
+  <meta name="twitter:title" content="${escapeHtml(title)} — Emira-public">
+  <meta name="twitter:description" content="${escapeHtml(description)}">
+  <meta name="twitter:image" content="https://zyltoai.dev/og.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/Emira-public/style.css">
+  <noscript><link rel="stylesheet" href="/noscript.css"></noscript>
 </head>
 <body class="intro-active">
   <div class="ambient" aria-hidden="true"></div>
+  <a href="#top" class="skip-link">Skip to content</a>
 
   <header class="topbar reveal-after-intro">
     <div class="topbar-inner">
@@ -325,16 +350,16 @@ function renderShell({ title, description, canonical, eyebrow, heading, bodyHtml
 
       <nav class="nav-links" aria-label="Emira-public navigation">
         <a href="/Emira-public/">Overview</a>
-        <a href="/Emira-public/docs/" class="is-current">Docs</a>
-        <a href="/Emira-public/docs/info">Dossier</a>
-        <a href="/Emira-public/docs/terms-of-service">Terms</a>
+        <a href="/Emira-public/docs/"${navCurrent("docs")}>Docs</a>
+        <a href="/Emira-public/docs/info"${navCurrent("dossier")}>Dossier</a>
+        <a href="/Emira-public/docs/terms-of-service"${navCurrent("terms")}>Terms</a>
       </nav>
 
       <div class="lang-switcher" role="group" aria-label="Language links">
-        <a href="/Emira-public/" class="lang-btn" data-lang="en">EN</a>
-        <a href="/Emira-public/zh" class="lang-btn" data-lang="zh">中文</a>
-        <a href="/Emira-public/ja" class="lang-btn" data-lang="ja">日本語</a>
-        <a href="/Emira-public/ko" class="lang-btn" data-lang="ko">한국어</a>
+        <a href="/Emira-public/" class="lang-btn" data-lang="en" lang="en">EN</a>
+        <a href="/Emira-public/zh" class="lang-btn" data-lang="zh" lang="zh-Hans">中文</a>
+        <a href="/Emira-public/ja" class="lang-btn" data-lang="ja" lang="ja">日本語</a>
+        <a href="/Emira-public/ko" class="lang-btn" data-lang="ko" lang="ko">한국어</a>
       </div>
     </div>
   </header>
@@ -384,6 +409,10 @@ function renderShell({ title, description, canonical, eyebrow, heading, bodyHtml
         <a href="/advice">Advice</a>
         <span class="footer-sep" aria-hidden="true">·</span>
         <a href="https://github.com/Zylto11/Emira-Public" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://x.com/Zylto11" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://www.twitch.tv/zylto11" target="_blank" rel="noopener noreferrer">Twitch</a>
       </nav>
 
       <div class="footer-email-row mono">
@@ -399,6 +428,7 @@ function renderShell({ title, description, canonical, eyebrow, heading, bodyHtml
     </div>
   </footer>
 
+  <div id="live-announcer" class="sr" aria-live="polite" aria-atomic="true"></div>
   <script type="module" src="/Emira-public/emira.js"></script>
 </body>
 </html>
@@ -430,10 +460,12 @@ for (const doc of DOCS) {
   const githubSourceUrl = `https://github.com/Zylto11/Emira-Public/blob/main/${doc.source}`;
   renderedDocs.set(doc.slug, { ...doc, proseHtml, githubSourceUrl });
 
+  const activeNav = doc.slug === "info" ? "dossier" : doc.slug === "terms-of-service" ? "terms" : "docs";
   const pageHtml = renderShell({
     title: doc.title,
     description: doc.description,
     canonical: `https://zyltoai.dev/Emira-public/docs/${doc.slug}`,
+    activeNav,
     eyebrow: `zyltoai.dev / Emira-public / docs / ${doc.slug}`,
     heading: doc.title,
     extraTopMeta: `
@@ -490,7 +522,7 @@ const otherDocsHtml = otherDocs
         </summary>
         <div class="doc-accordion-body">
           <div class="doc-inline-toolbar">
-            <span class="doc-card-path mono" style="padding-top: 0;">${escapeHtml(doc.source)}</span>
+            <span class="doc-card-path mono pt-0">${escapeHtml(doc.source)}</span>
             <div class="hero-actions">
               <a href="/Emira-public/docs/${doc.slug}" class="g-btn g-btn--compact">Standalone page ↗</a>
               <a href="${escapeHtml(doc.githubSourceUrl)}" target="_blank" rel="noopener noreferrer" class="g-btn g-btn--compact">GitHub source ↗</a>
@@ -527,7 +559,7 @@ const docsIndexHtml = renderShell({
           <a href="${escapeHtml(generalTos.githubSourceUrl)}" target="_blank" rel="noopener noreferrer" class="g-btn g-btn--compact">GitHub source ↗</a>
         </div>
       </div>
-      <article class="g-card prose-card prose" style="margin-top: 0;">
+      <article class="g-card prose-card prose mt-0">
         ${generalTos.proseHtml}
       </article>
     </section>
@@ -555,7 +587,9 @@ await fs.writeFile(path.join(docsDir, "index.html"), docsIndexHtml, "utf8");
 const notFoundHtml = renderShell({
   title: "404",
   description: "Page not found under /Emira-public.",
-  canonical: "https://zyltoai.dev/Emira-public/",
+  canonical: null,
+  noindex: true,
+  activeNav: null,
   eyebrow: "zyltoai.dev / Emira-public · error 404",
   heading: "Page not found",
   extraTopMeta: `<p class="hero-lead reveal-after-intro">That page or document doesn't exist under Emira-public.</p>`,
@@ -589,7 +623,17 @@ await fs.writeFile(
     "  X-Content-Type-Options: nosniff",
     "  X-Frame-Options: DENY",
     "  Referrer-Policy: strict-origin-when-cross-origin",
+    "  Permissions-Policy: camera=(), microphone=(), geolocation=()",
+    "  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-ancestors 'none'; base-uri 'self'; object-src 'none'",
     "  Cache-Control: public, max-age=0, must-revalidate",
+    "",
+    "/Emira-public/style.css",
+    "  ! Cache-Control",
+    "  Cache-Control: public, max-age=3600, stale-while-revalidate=86400",
+    "",
+    "/Emira-public/emira.js",
+    "  ! Cache-Control",
+    "  Cache-Control: public, max-age=3600, stale-while-revalidate=86400",
     "",
   ].join("\n"),
   "utf8",

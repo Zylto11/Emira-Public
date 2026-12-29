@@ -1,19 +1,21 @@
 const STORAGE_KEY = "zyltoai-lang";
 
 function syncLanguagePreference() {
-  const pageLang = (document.documentElement.lang || "en").toLowerCase();
-  const normalized = pageLang.startsWith("zh")
-    ? "zh"
-    : pageLang.startsWith("ja")
-      ? "ja"
-      : pageLang.startsWith("ko")
-        ? "ko"
-        : "en";
+  if (document.body.dataset.langPage === "true") {
+    const pageLang = (document.documentElement.lang || "en").toLowerCase();
+    const normalized = pageLang.startsWith("zh")
+      ? "zh"
+      : pageLang.startsWith("ja")
+        ? "ja"
+        : pageLang.startsWith("ko")
+          ? "ko"
+          : "en";
 
-  try {
-    localStorage.setItem(STORAGE_KEY, normalized);
-  } catch {
-    // Ignore restricted storage
+    try {
+      localStorage.setItem(STORAGE_KEY, normalized);
+    } catch {
+      // Ignore restricted storage
+    }
   }
 
   document.querySelectorAll(".lang-btn[data-lang]").forEach((link) => {
@@ -43,6 +45,7 @@ function runIntroSweep() {
 }
 
 function bindPointerHighlights() {
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
   document.querySelectorAll(".g-btn, .g-card").forEach((el) => {
     el.addEventListener("pointermove", (event) => {
       const rect = el.getBoundingClientRect();
@@ -76,6 +79,13 @@ function bindCopyButtons() {
       }
 
       labelEl.textContent = copiedLabel;
+      const announcer = document.getElementById("live-announcer");
+      if (announcer) {
+        announcer.textContent = "";
+        window.requestAnimationFrame(() => {
+          announcer.textContent = `${copiedLabel}: ${text}`;
+        });
+      }
       if (timer) window.clearTimeout(timer);
       timer = window.setTimeout(() => {
         labelEl.textContent = defaultLabel;

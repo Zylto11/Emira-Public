@@ -111,8 +111,50 @@ main {
   position: absolute;
   width: 1px;
   height: 1px;
+  padding: 0;
+  margin: -1px;
   overflow: hidden;
   clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: 0 0 0 1px var(--c-periwinkle), 0 8px 24px rgba(0, 0, 0, 0.55);
+  transform: translateY(-200%);
+  transition: transform 0.15s ease;
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+  outline: 2px solid var(--c-lilac);
+  outline-offset: 2px;
+}
+
+.mt-0 {
+  margin-top: 0;
+}
+
+.mt-sm {
+  margin-top: 1rem;
+}
+
+.mt-md {
+  margin-top: 1.1rem;
+}
+
+.pt-0 {
+  padding-top: 0;
 }
 
 a {
@@ -138,7 +180,7 @@ a {
 }
 
 .topbar-inner {
-  max-width: 860px;
+  max-width: 840px;
   margin: 0 auto;
   padding: 0.9rem 1.5rem;
   display: flex;
@@ -276,11 +318,16 @@ a {
   box-shadow: inset 0 0 0 1px rgba(187, 173, 255, 0.55), 0 0 14px -4px rgba(159, 160, 255, 0.45);
 }
 
+.lang-btn:focus-visible {
+  outline: 1px solid var(--c-periwinkle);
+  outline-offset: 1px;
+}
+
 /* =========================================================
    Main Layout & Dividers
    ========================================================= */
 .container {
-  max-width: 860px;
+  max-width: 840px;
   margin: 0 auto;
   padding: 3.5rem 1.5rem 4rem;
 }
@@ -858,8 +905,14 @@ body.intro-settled .reveal-after-intro {
   display: none;
 }
 
-.doc-accordion > summary:hover {
+.doc-accordion > summary:hover,
+.doc-accordion > summary:focus-visible {
   background: var(--grad-surface-hover);
+  outline: none;
+}
+
+.doc-accordion > summary:focus-visible {
+  box-shadow: inset 0 0 0 1px var(--c-periwinkle);
 }
 
 .doc-summary-main {
@@ -1025,6 +1078,12 @@ td {
 
 .faq-item summary::-webkit-details-marker {
   display: none;
+}
+
+.faq-item summary:focus-visible {
+  outline: 1px solid var(--c-periwinkle);
+  outline-offset: 4px;
+  border-radius: 3px;
 }
 
 .faq-item summary::after {
@@ -1424,13 +1483,25 @@ td {
 /* =========================================================
    Responsive & Reduced Motion
    ========================================================= */
-@media (max-width: 720px) {
+@media (max-width: 700px) {
+  .topbar-inner {
+    padding: 0.75rem 1.15rem;
+    gap: 0.65rem;
+  }
+
   .container {
     padding: 2.5rem 1.15rem 3rem;
   }
 
   .nav-links {
-    display: none;
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.05rem;
+    padding-top: 0.45rem;
+    border-top: 1px solid rgba(136, 149, 179, 0.12);
+    font-size: 0.82rem;
   }
 
   .docs-grid {
@@ -1448,6 +1519,10 @@ td {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   body.intro-active .sweep-mask,
   body.intro-active .sweep-beam {
     animation: none !important;
@@ -1458,5 +1533,21 @@ td {
   }
   .sweep-beam {
     display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .brand-text,
+  .eyebrow,
+  .banner,
+  .doc-title,
+  .section-index,
+  .stack-ver,
+  .doc-card-arrow,
+  .prose h2 {
+    background: none;
+    -webkit-background-clip: initial;
+    background-clip: initial;
+    color: CanvasText;
   }
 }

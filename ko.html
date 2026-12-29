@@ -8,23 +8,36 @@
   <meta name="theme-color" content="#08090e">
   <link rel="canonical" href="https://zyltoai.dev/Emira-public/ko">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
   <meta property="og:site_name" content="zyltoai.dev">
   <meta property="og:title" content="Project Emira — zyltoai.dev">
   <meta property="og:description" content="Zylto11이 혼자서 만들고 있는 AI 버튜버입니다.">
   <meta property="og:url" content="https://zyltoai.dev/Emira-public/ko">
   <meta property="og:image" content="https://zyltoai.dev/og.png">
-  <link rel="alternate" hreflang="en" href="/Emira-public/">
-  <link rel="alternate" hreflang="zh-Hans" href="/Emira-public/zh">
-  <link rel="alternate" hreflang="ja" href="/Emira-public/ja">
-  <link rel="alternate" hreflang="ko" href="/Emira-public/ko">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Zylto11">
+  <meta name="twitter:creator" content="@Zylto11">
+  <meta name="twitter:title" content="Project Emira — zyltoai.dev">
+  <meta name="twitter:description" content="Zylto11이 혼자서 만들고 있는 AI 버튜버입니다.">
+  <meta name="twitter:image" content="https://zyltoai.dev/og.png">
+  <link rel="alternate" hreflang="x-default" href="https://zyltoai.dev/Emira-public/">
+  <link rel="alternate" hreflang="en" href="https://zyltoai.dev/Emira-public/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zyltoai.dev/Emira-public/zh">
+  <link rel="alternate" hreflang="ja" href="https://zyltoai.dev/Emira-public/ja">
+  <link rel="alternate" hreflang="ko" href="https://zyltoai.dev/Emira-public/ko">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/Emira-public/style.css">
+  <noscript><link rel="stylesheet" href="/noscript.css"></noscript>
 </head>
-<body class="intro-active">
+<body class="intro-active" data-lang-page="true">
   <div class="ambient" aria-hidden="true"></div>
+  <a href="#top" class="skip-link">본문으로 건너뛰기</a>
 
   <header class="topbar reveal-after-intro">
     <div class="topbar-inner">
@@ -219,7 +232,7 @@ Retained Context
             <tr><th scope="row">중국어 (표준어)</th><td>새 목소리로 가능 (방송에는 아직 적용 전)</td><td>가능</td></tr>
           </table>
         </div>
-        <p style="margin-top: 1rem;">지금은 영어로 말을 걸 때 가장 잘 알아듣습니다. 일본어, 한국어, 중국어도 이해할 수 있도록 개발하고 있습니다. 이 네 가지 외에 다른 언어를 추가할 계획은 없습니다.</p>
+        <p class="mt-sm">지금은 영어로 말을 걸 때 가장 잘 알아듣습니다. 일본어, 한국어, 중국어도 이해할 수 있도록 개발하고 있습니다. 이 네 가지 외에 다른 언어를 추가할 계획은 없습니다.</p>
       </div>
     </section>
 
@@ -240,7 +253,7 @@ Retained Context
             <tr><th scope="row">지난 합방</th><td>아직 없음</td></tr>
           </table>
         </div>
-        <ul class="clean-list" style="margin-top: 1.1rem;">
+        <ul class="clean-list mt-md">
           <li><span>Emira는 AI로 구동됩니다. 사람이 대답을 써 주는 것이 아니니 Emira의 말을 너무 진지하게 받아들이지 말아 주세요.</span></li>
           <li><span>대화 내용은 저장되어 Emira를 개선하는 데 쓰일 수 있습니다. 자세한 내용은 아래 약관을 확인해 주세요.</span></li>
         </ul>
@@ -403,6 +416,7 @@ Retained Context
     </div>
   </footer>
 
+  <div id="live-announcer" class="sr" aria-live="polite" aria-atomic="true"></div>
   <script type="module" src="/Emira-public/emira.js"></script>
 </body>
 </html>

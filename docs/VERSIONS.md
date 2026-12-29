@@ -27,6 +27,6 @@ What you see and hear on stream, version by version. How Emira is built stays pr
 | Text chat on Discord | Yes | |
 | Talk to guests by voice | Not yet | |
 | Sing | Yes | |
-| Play games (experimental) | Not yet | |
+| Play games | Not yet | |
 | Live2D support (VTube Studio) | Yes | |
 | Live3D support | Not yet, in development | |
