@@ -948,10 +948,12 @@ body.intro-settled .reveal-after-intro {
 
 .clean-list li::before {
   content: "";
-  width: 7px;
-  height: 1.5px;
+  width: 8px;
+  height: 2px;
+  border-radius: 1px;
   flex-shrink: 0;
-  transform: translateY(-0.28em);
+  position: relative;
+  top: -0.25em;
   background: linear-gradient(90deg, var(--c-indigo), var(--c-lilac));
 }
 
@@ -1006,6 +1008,7 @@ td {
 
 .faq-item {
   padding: 0.95rem 1.25rem;
+  overflow: hidden;
 }
 
 .faq-item summary {
@@ -1030,7 +1033,7 @@ td {
   font-size: 1rem;
   color: var(--c-periwinkle);
   flex-shrink: 0;
-  transition: transform 0.2s ease, color 0.2s ease;
+  transition: transform 0.22s ease, color 0.2s ease;
 }
 
 .faq-item[open] summary::after {
@@ -1043,6 +1046,7 @@ td {
   color: var(--text-secondary);
   font-size: 0.92rem;
   line-height: 1.65;
+  transform-origin: top;
 }
 
 .faq-item strong {
@@ -1240,12 +1244,13 @@ td {
   position: relative;
   isolation: isolate;
   margin: 1.15rem 0 1.25rem;
-  padding: 1.15rem 1.35rem;
+  padding: 1.25rem 1.5rem;
   border-radius: var(--radius-sm);
   background: var(--grad-surface-subtle);
   overflow-x: auto;
+  text-align: center;
   font-size: 0.84rem;
-  line-height: 1.45;
+  line-height: 1.48;
   color: var(--c-lavender);
 }
 
@@ -1264,12 +1269,14 @@ td {
 }
 
 .diagram-block code {
+  display: inline-block;
   border: 0;
   padding: 0;
   background: transparent;
   color: inherit;
   font-size: inherit;
   white-space: pre;
+  text-align: center;
 }
 
 /* =========================================================

@@ -27,18 +27,18 @@ Emira operates as an ongoing interactive system. It incorporates external events
 
 ```text
 External Events / Internal Activity
-              |
-              v
-           EMIRA
-              |
-              v
-      Responses / Actions
-              |
-              v
-       Subsequent Activity
+|
+v
+EMIRA
+|
+v
+Responses / Actions
+|
+v
+Subsequent Activity
 
-       Retained Context
-       <----> EMIRA
+Retained Context
+<----> EMIRA
 ```
 
 ---

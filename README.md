@@ -2,7 +2,7 @@
 
 The public repository for the private **Emira** project. This repository hosts documentation published for legal, verification, informational, and educational purposes.
 
-> **Notice:** This project does **NOT** have any CRYPTOCURRENCY COINS, NFTs, OR COURSES ON HOW TO MAKE YOUR OWN VERSION. Anyone claiming otherwise is fake and may face legal action.
+> **Notice:** This project is affiliated with **no cryptocurrency coins, NFTs or courses** for making your own version. Anyone claiming otherwise is fake.
 
 ## Project Information
 * [Project Dossier](INFO.md)

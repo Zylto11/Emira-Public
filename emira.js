@@ -122,8 +122,109 @@ function bindDocsControls() {
   openHashDoc();
 }
 
+function bindFaqAnimations() {
+  const items = Array.from(document.querySelectorAll(".faq-item"));
+  if (!items.length) return;
+
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reducedMotion || typeof Element.prototype.animate !== "function") return;
+
+  const DURATION = 220;
+  const EASING = "cubic-bezier(0.22, 1, 0.36, 1)";
+
+  items.forEach((details) => {
+    const summary = details.querySelector("summary");
+    const content = details.querySelector("p");
+    if (!summary || !content) return;
+
+    let anim = null;
+    let isClosing = false;
+    let isExpanding = false;
+
+    const resetInline = () => {
+      details.style.height = "";
+      details.style.overflow = "";
+    };
+
+    summary.addEventListener("click", (event) => {
+      event.preventDefault();
+      details.style.overflow = "hidden";
+
+      if (isClosing || !details.open) {
+        // Open with brief pullout animation
+        if (anim) anim.cancel();
+        isClosing = false;
+        isExpanding = true;
+
+        const startHeight = details.offsetHeight;
+        details.open = true;
+        const endHeight = details.scrollHeight;
+
+        content.animate(
+          [
+            { opacity: 0, transform: "translateY(-6px)" },
+            { opacity: 1, transform: "translateY(0)" },
+          ],
+          { duration: DURATION, easing: EASING, fill: "forwards" },
+        );
+
+        anim = details.animate(
+          [{ height: `${startHeight}px` }, { height: `${endHeight}px` }],
+          { duration: DURATION, easing: EASING },
+        );
+
+        anim.onfinish = () => {
+          isExpanding = false;
+          anim = null;
+          resetInline();
+        };
+        anim.oncancel = () => {
+          isExpanding = false;
+        };
+      } else if (isExpanding || details.open) {
+        // Close with brief pull-in animation
+        if (anim) anim.cancel();
+        isExpanding = false;
+        isClosing = true;
+
+        const startHeight = details.offsetHeight;
+        const style = window.getComputedStyle(details);
+        const padTop = parseFloat(style.paddingTop) || 0;
+        const padBottom = parseFloat(style.paddingBottom) || 0;
+        const borderTop = parseFloat(style.borderTopWidth) || 0;
+        const borderBottom = parseFloat(style.borderBottomWidth) || 0;
+        const endHeight = Math.ceil(summary.offsetHeight + padTop + padBottom + borderTop + borderBottom);
+
+        content.animate(
+          [
+            { opacity: 1, transform: "translateY(0)" },
+            { opacity: 0, transform: "translateY(-6px)" },
+          ],
+          { duration: DURATION - 40, easing: EASING, fill: "forwards" },
+        );
+
+        anim = details.animate(
+          [{ height: `${startHeight}px` }, { height: `${endHeight}px` }],
+          { duration: DURATION, easing: EASING },
+        );
+
+        anim.onfinish = () => {
+          details.open = false;
+          isClosing = false;
+          anim = null;
+          resetInline();
+        };
+        anim.oncancel = () => {
+          isClosing = false;
+        };
+      }
+    });
+  });
+}
+
 syncLanguagePreference();
 bindPointerHighlights();
 bindCopyButtons();
 bindDocsControls();
+bindFaqAnimations();
 runIntroSweep();
