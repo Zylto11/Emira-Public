@@ -1,7 +1,7 @@
 ﻿# Emira-Public
 
 The public repository for the private **Emira** project. This repository hosts documentation published for legal, verification, informational, and educational purposes.
-
+There is now a website [here](https://zyltoai.dev/Emira-public/)
 > **Notice:** This project is affiliated with **no cryptocurrency coins, NFTs or courses** for making your own version. Anyone claiming otherwise is fake.
 
 ## Project Information
