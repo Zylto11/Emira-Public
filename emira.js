@@ -222,9 +222,31 @@ function bindFaqAnimations() {
   });
 }
 
+function applyCopyrightYear() {
+  const year = Math.max(2026, new Date().getUTCFullYear());
+  document.querySelectorAll(".footer-copy").forEach((el) => {
+    el.textContent = el.textContent.replace(/©\s*\d{4}/, `© ${year}`);
+  });
+}
+
+function scheduleNextUtcYearTick() {
+  const now = new Date();
+  const nextJan1Utc = Date.UTC(now.getUTCFullYear() + 1, 0, 1, 0, 0, 0, 0);
+  const msUntil = nextJan1Utc - now.getTime();
+  // Avoid 32-bit setTimeout overflow; schedule only when within 24 hours
+  if (msUntil > 0 && msUntil <= 86_400_000) {
+    window.setTimeout(() => {
+      applyCopyrightYear();
+      scheduleNextUtcYearTick();
+    }, msUntil + 50);
+  }
+}
+
 syncLanguagePreference();
 bindPointerHighlights();
 bindCopyButtons();
 bindDocsControls();
 bindFaqAnimations();
+applyCopyrightYear();
+scheduleNextUtcYearTick();
 runIntroSweep();
